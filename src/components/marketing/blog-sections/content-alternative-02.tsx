@@ -43,19 +43,19 @@ export const ContentAlternative02 = ({ article }: { article: NimbusArticle }) =>
                 <Carousel.Root opts={{ align: "start" }} className="mt-12 md:mt-16">
                     <Carousel.Content overflowHidden={false} className="gap-6 pr-4 md:pr-8 lg:gap-8">
                         {[
-                            { alt: "Image provided by Unsplash.com", imgUrl: "https://www.untitledui.com/marketing/blog-post-carousel-0.webp" },
-                            { alt: "Image provided by Unsplash.com", imgUrl: "https://www.untitledui.com/marketing/blog-post-carousel-1.webp" },
+                            { alt: "Bids of different prices rising from an auction board", imgUrl: "news/thumbnails/unified-auction.jpg" },
+                            { alt: "Two phones, one showing an ad and one showing a broken ad", imgUrl: "news/thumbnails/render-rate.jpg" },
                             {
-                                alt: "Image provided by Unsplash.com",
-                                imgUrl: "https://images.unsplash.com/photo-1609081144289-eacc3108cd03?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1287&q=80",
+                                alt: "The Nimbus Plus cloud with its benefits around it",
+                                imgUrl: "news/thumbnails/nimbus-plus.jpg",
                             },
                             {
-                                alt: "Image provided by Unsplash.com",
-                                imgUrl: "https://images.unsplash.com/photo-1656356594220-7bec7673307f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2971&q=80",
+                                alt: "Two overlapping circles that do not line up",
+                                imgUrl: "news/thumbnails/discrepancy.jpg",
                             },
                             {
-                                alt: "Image provided by Unsplash.com",
-                                imgUrl: "https://images.unsplash.com/photo-1648536474453-2b9e03f0238c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1287&q=80",
+                                alt: "A policy document with a shield",
+                                imgUrl: "news/thumbnails/data-policy.jpg",
                             },
                         ].map((item) => (
                             <Carousel.Item key={item.imgUrl} className="basis-auto">

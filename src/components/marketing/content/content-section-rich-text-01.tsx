@@ -1,4 +1,4 @@
-import { Check, Copy01, Link01 } from "@untitledui/icons";
+import { Check, Copy01 } from "@untitledui/icons";
 import { Button } from "@/components/base/buttons/button";
 import { Facebook, LinkedIn, X } from "@/components/foundations/social-icons";
 import { useClipboard } from "@/hooks/use-clipboard";
@@ -35,21 +35,11 @@ export const ContentSectionRichText01 = () => {
                         <figure>
                             <img
                                 className="h-60 w-full object-cover md:h-120"
-                                src="unsplash/data-analytics-dashboard-screen/data-analytics-dashboard-screen-JKUTrJ4vK00.jpg"
-                                alt="Analytics graphs on a laptop screen"
+                                src="news/thumbnails/unified-auction.jpg"
+                                alt="Bids of different prices rising from an auction board"
                             />
                             <figcaption>
-                                <Link01 className="size-4 text-utility-neutral-400" />
-                                <span>
-                                    Photo by{" "}
-                                    <a
-                                        href="https://unsplash.com/@lukechesser?utm_source=nimbus_design_system&utm_medium=referral"
-                                        className="rounded-xs outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2"
-                                    >
-                                        Luke Chesser
-                                    </a>{" "}
-                                    on Unsplash
-                                </span>
+                                <span>Bids at different prices competing in one unified auction.</span>
                             </figcaption>
                         </figure>
 
@@ -116,21 +106,11 @@ export const ContentSectionRichText01 = () => {
                         <figure>
                             <img
                                 className="h-110 w-full object-cover md:h-210"
-                                src="unsplash/person-using-smartphone-mobile-app/person-using-smartphone-mobile-app-HbyYFFokvm0.jpg"
-                                alt="Person using a mobile app on a smartphone"
+                                src="news/thumbnails/dynamic-unit.jpg"
+                                alt="The Nimbus Dynamic Unit shown in three app layouts"
                             />
                             <figcaption>
-                                <Link01 className="size-4 text-utility-neutral-400" />
-                                <span>
-                                    Photo by{" "}
-                                    <a
-                                        href="https://unsplash.com/@plhnk?utm_source=nimbus_design_system&utm_medium=referral"
-                                        className="rounded-xs outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2"
-                                    >
-                                        Paul Hanaoka
-                                    </a>{" "}
-                                    on Unsplash
-                                </span>
+                                <span>The Nimbus Dynamic Unit in three app layouts.</span>
                             </figcaption>
                         </figure>
 

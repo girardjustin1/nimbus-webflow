@@ -312,9 +312,9 @@ export const tumblrCaseStudy: NimbusArticle = {
     author: { name: "Nimbus Ad Ops", href: "#", avatarUrl: "https://i.pravatar.cc/150?img=15" },
     publishedAt: "19 May 2026",
     readingTime: "6 min read",
-    thumbnailUrl: "unsplash/mobile-phone-app-technology/mobile-phone-app-technology-9e9PD9blAto.jpg",
-    heroImage: "unsplash/mobile-phone-app-technology/mobile-phone-app-technology-9e9PD9blAto.jpg",
-    heroImageAlt: "A smartphone displaying a mobile app",
+    thumbnailUrl: "news/thumbnails/tumblr.jpg",
+    heroImage: "news/thumbnails/tumblr.jpg",
+    heroImageAlt: "Hands holding a phone running the Tumblr app",
     tags: [
         { name: "Case Study", color: "brand", href: "#" },
         { name: "Full-Stack Mediation", color: "sky", href: "#" },

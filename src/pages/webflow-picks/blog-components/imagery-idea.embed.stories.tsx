@@ -37,10 +37,10 @@ type Story = StoryObj<Args>;
 /** Point the image URL at a Webflow asset (e.g. from your blog-src folder). Toggle the caption on/off and edit the note freely. */
 export const Embed: Story = {
     args: {
-        imageUrl: "https://images.unsplash.com/photo-1522199755839-a2bacb67c546?w=1200&q=80",
-        alt: "A person using a mobile app on a smartphone",
+        imageUrl: "news/thumbnails/dynamic-unit.jpg",
+        alt: "The Nimbus Dynamic Unit shown in three app layouts",
         showCaption: true,
-        caption: "Imagery idea: A publisher reviewing in-app monetization dashboards",
+        caption: "Imagery idea: The Nimbus Dynamic Unit in three app layouts",
         ratio: "16/9",
     },
     render: (args) => (

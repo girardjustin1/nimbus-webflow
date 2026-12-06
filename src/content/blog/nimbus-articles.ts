@@ -52,10 +52,10 @@ export const nimbusArticles: NimbusArticle[] = [
     {
         id: "dynamic-unit",
         slug: "nimbus-dynamic-unit",
-        heroImage: "unsplash/person-using-smartphone-mobile-app/person-using-smartphone-mobile-app-HbyYFFokvm0.jpg",
-        heroImageAlt: "Person using a mobile app on a smartphone",
+        heroImage: "news/heroes/dynamic-unit.jpg",
+        heroImageAlt: "The Nimbus Dynamic Unit shown in three app layouts",
         href: "#",
-        thumbnailUrl: "https://picsum.photos/seed/nimbus-dynamic-unit/1200/800",
+        thumbnailUrl: "news/thumbnails/dynamic-unit.jpg",
         title: "The Nimbus Dynamic Unit: A Native Ad Experience Without Sacrificing Demand",
         summary:
             "The Dynamic Unit is infinitely customizable to your app's look and UX — while accepting programmatic demand in multiple formats so you never trade a native feel for fill.",
@@ -154,10 +154,10 @@ export const nimbusArticles: NimbusArticle[] = [
     {
         id: "ad-quality",
         slug: "ad-quality",
-        heroImage: "unsplash/streaming-video-content-mobile-app/streaming-video-content-mobile-app-f00CbjZuO1Y.jpg",
-        heroImageAlt: "Smartphone displaying an app interface",
+        heroImage: "news/heroes/reviews.jpg",
+        heroImageAlt: "A phone surrounded by review stars, with a 4.9 out of 5 rating",
         href: "#",
-        thumbnailUrl: "https://picsum.photos/seed/nimbus-ad-quality/1200/800",
+        thumbnailUrl: "news/thumbnails/reviews.jpg",
         title: "Your Reviews Are Part of Your Revenue: How Nimbus Approaches Ad Quality",
         summary:
             "Your app's rating took years to earn and monetization can damage it fast. Here's how Nimbus treats ad quality — creative validation, surgical blocking, and revenue-aware decisions — as part of the job.",
@@ -240,10 +240,10 @@ export const nimbusArticles: NimbusArticle[] = [
     {
         id: "floors",
         slug: "floors-pricing-power",
-        heroImage: "unsplash/financial-trading-data-dashboard-screen/financial-trading-data-dashboard-screen-fiXLQXAhCfk.jpg",
-        heroImageAlt: "Stock market candlestick chart on a screen",
+        heroImage: "news/heroes/floors.jpg",
+        heroImageAlt: "Arrows for winning bids rising above a price floor line",
         href: "#",
-        thumbnailUrl: "https://picsum.photos/seed/nimbus-floors/1200/800",
+        thumbnailUrl: "news/thumbnails/floors.jpg",
         title: "Floors Are a Publisher's Pricing Power",
         summary:
             "Bidding handed pricing leverage to the buy side. Floors are how publishers push back — and with granular, dynamic flooring, you set the terms the market has to beat.",
@@ -317,10 +317,10 @@ export const nimbusArticles: NimbusArticle[] = [
     {
         id: "prebid",
         slug: "prebid-live-on-nimbus",
-        heroImage: "unsplash/futuristic-network-connection-technology/futuristic-network-connection-technology-pREq0ns_p_E.jpg",
-        heroImageAlt: "Abstract network of connected nodes",
+        heroImage: "news/heroes/prebid.jpg",
+        heroImageAlt: "The Nimbus and Prebid logos side by side",
         href: "#",
-        thumbnailUrl: "https://picsum.photos/seed/nimbus-prebid/1200/800",
+        thumbnailUrl: "news/thumbnails/prebid.jpg",
         title: "Prebid Is Now Live on Nimbus",
         summary:
             "Open-source server-side demand, activated without another SDK — Prebid Server demand now competes in the Nimbus unified auction on equal terms.",

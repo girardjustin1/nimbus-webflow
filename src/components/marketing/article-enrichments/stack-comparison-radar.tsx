@@ -31,7 +31,8 @@ export const StackComparisonRadar = ({ title = "Nimbus vs. a legacy stack", data
         <h3 className="text-[18px] font-semibold text-[#181d27]">{title}</h3>
 
         <ResponsiveContainer width="100%" height={340}>
-            <RadarChart data={data} outerRadius="70%">
+            {/* Long axis labels ("Fill retention") run past the drawing area on a phone; let them use the card's padding instead of being cut. */}
+            <RadarChart data={data} outerRadius="70%" className="[&_.recharts-surface]:overflow-visible">
                 <PolarGrid stroke="#e9eaeb" />
                 <PolarAngleAxis dataKey="dimension" tick={{ fill: "#535862", fontSize: 13 }} />
                 <PolarRadiusAxis angle={90} domain={[0, 10]} tick={{ fill: "#a4a7ae", fontSize: 11 }} tickCount={6} />
