@@ -24,8 +24,8 @@ const enriched02: NimbusArticle = {
         {
             type: "quote",
             text: "Without a floor, the auction quietly negotiates you down to the lowest price you'll tolerate — and never tells you it happened.",
-            attribution: "Priya Nair",
-            role: "Director of Yield, Nimbus",
+            attribution: "Nimbus Yield Team",
+            role: "Publisher pricing strategy",
             variant: "pink",
             layout: "centered",
         },
@@ -76,8 +76,8 @@ const enriched02: NimbusArticle = {
         {
             type: "quote",
             text: "The floor that priced your December surge is leaving money on the table by February. Dynamic floors move so you don't have to.",
-            attribution: "Marcus Feld",
-            role: "Senior Yield Strategist, Nimbus",
+            attribution: "Nimbus Yield Team",
+            role: "Dynamic flooring",
             variant: "pink",
             layout: "centered",
         },

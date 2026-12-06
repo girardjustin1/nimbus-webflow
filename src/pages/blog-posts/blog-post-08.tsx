@@ -215,21 +215,19 @@ const ContentSplitImage03 = ({ article }: { article: NimbusArticle }) => {
                             <ul className="flex flex-col gap-6">
                                 {[
                                     {
-                                        name: "Marcus Bell",
-                                        role: "Product Manager",
-                                    },
-                                    {
                                         name: "Dana Wolfe",
                                         role: "Product Manager",
+                                        avatarUrl: "sample-people/dana-wolfe.jpg",
                                     },
                                     {
                                         name: "Noah Frank",
                                         role: "Frontend Engineer",
+                                        avatarUrl: "sample-people/noah-frank.jpg",
                                     },
                                 ].map((item) => (
                                     <li key={item.name}>
                                         <div className="flex items-center gap-3">
-                                            <Avatar alt={item.name} size="lg" />
+                                            <Avatar alt={item.name} src={item.avatarUrl} size="lg" />
                                             <div>
                                                 <p className="text-md font-semibold text-primary">{item.name}</p>
                                                 <p className="text-md text-tertiary">{item.role}</p>
@@ -274,21 +272,19 @@ const ContentSplitImage03 = ({ article }: { article: NimbusArticle }) => {
                                 <ul className="flex flex-col gap-6">
                                     {[
                                         {
-                                            name: "Marcus Bell",
-                                            role: "Product Manager",
-                                        },
-                                        {
                                             name: "Dana Wolfe",
                                             role: "Product Manager",
+                                            avatarUrl: "sample-people/dana-wolfe.jpg",
                                         },
                                         {
                                             name: "Noah Frank",
                                             role: "Frontend Engineer",
+                                            avatarUrl: "sample-people/noah-frank.jpg",
                                         },
                                     ].map((item) => (
                                         <li key={item.name}>
                                             <div className="flex items-center gap-3">
-                                                <Avatar alt={item.name} size="lg" />
+                                                <Avatar alt={item.name} src={item.avatarUrl} size="lg" />
                                                 <div>
                                                     <p className="text-md font-semibold text-primary">{item.name}</p>
                                                     <p className="text-md text-tertiary">{item.role}</p>

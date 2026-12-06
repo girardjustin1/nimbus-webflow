@@ -40,8 +40,8 @@ const enriched01: NimbusArticle = {
         {
             type: "quote",
             text: "A native unit shouldn't have to choose between looking right and filling. The Dynamic Unit takes multi-format programmatic demand and makes every winning creative look like it belongs in your app.",
-            attribution: "Marcus Lee",
-            role: "Head of Product, Nimbus",
+            attribution: "Nimbus Product",
+            role: "Dynamic Unit",
             variant: "navy",
             layout: "border",
         },
@@ -80,8 +80,9 @@ const enriched01: NimbusArticle = {
         {
             type: "quote",
             text: "We swapped in the Dynamic Unit and kept our swipe-native feel exactly as it was. The difference showed up in the eCPM, not the UX.",
-            attribution: "VP Monetization",
-            role: "Top-100 iOS publisher",
+            attribution: "Elena Vasquez",
+            avatarSrc: "sample-people/elena-vasquez.jpg",
+            role: "Head of Growth, social app",
             variant: "navy",
             layout: "border",
         },

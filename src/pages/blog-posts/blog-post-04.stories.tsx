@@ -65,7 +65,7 @@ const enriched03: NimbusArticle = {
         },
         {
             type: "quote",
-            text: "Most stacks add demand by adding architecture. That's backwards.",
+            text: "Most stacks add demand by adding architecture — another SDK, another wrapper, another auction running quietly off to the side. That’s backwards.",
             attribution: "Kristen Smith, Chief Product Officer, Nimbus",
             avatarSrc: "news/people/kristen-smith.jpg",
             role: "Chief Product Officer, Nimbus",
@@ -112,7 +112,7 @@ const enriched03: NimbusArticle = {
         },
         {
             type: "quote",
-            text: "The job is to let more demand compete without making the system heavier or less fair. Every bid competes on the same terms. That's the whole design.",
+            text: "Every bid competes on the same terms. That’s the whole design.",
             attribution: "Kristen Smith, Chief Product Officer, Nimbus",
             avatarSrc: "news/people/kristen-smith.jpg",
             role: "Chief Product Officer, Nimbus",

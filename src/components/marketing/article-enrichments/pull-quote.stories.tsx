@@ -7,7 +7,7 @@ const meta = {
     parameters: { layout: "padded" },
     tags: ["autodocs"],
     args: {
-        quote: "Every bid competes on the same terms. That's the whole design.",
+        quote: "Every bid competes on the same terms. That’s the whole design.",
         attribution: "Kristen Smith",
         avatarSrc: "news/people/kristen-smith.jpg",
         role: "Chief Product Officer, Nimbus",
@@ -59,28 +59,32 @@ export const Testimonials: Story = {
                 variant="teal"
                 quote="Switching to Nimbus lifted our eCPMs 31% in the first quarter — without adding a single SDK."
                 attribution="Priya Nair"
-                role="Head of Monetization, Northwind Media"
+                avatarSrc="sample-people/priya-nair.jpg"
+                role="Head of Monetization, news app"
             />
             <PullQuote
                 layout="card"
                 variant="pink"
                 quote="The Dynamic Unit let us keep our native feel without leaving demand on the table."
                 attribution="Marcus Bell"
-                role="VP Product, Skylark"
+                avatarSrc="sample-people/marcus-bell.jpg"
+                role="VP Product, games studio"
             />
             <PullQuote
                 layout="card"
                 variant="navy"
                 quote="Nimbus' ad quality tooling protected our app rating through our biggest growth year."
                 attribution="Elena Vasquez"
-                role="Head of Growth, Loop"
+                avatarSrc="sample-people/elena-vasquez.jpg"
+                role="Head of Growth, social app"
             />
             <PullQuote
                 layout="card"
                 variant="teal"
                 quote="Floors finally feel like a lever we control — pricing power we didn't have before."
                 attribution="Chris Tanaka"
-                role="Yield Lead, Beacon"
+                avatarSrc="sample-people/chris-tanaka.jpg"
+                role="Yield Lead, streaming app"
             />
         </div>
     ),

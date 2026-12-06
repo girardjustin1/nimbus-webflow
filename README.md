@@ -46,7 +46,7 @@ studies and news, designed as one system and shipped as pieces an author pastes 
 | **7** foundations | [Color](https://girardjustin1.github.io/nimbus-webflow/?path=/docs/foundations-color--docs) · [Typography](https://girardjustin1.github.io/nimbus-webflow/?path=/docs/foundations-typography--docs) · [Icons](https://girardjustin1.github.io/nimbus-webflow/?path=/docs/foundations-icons--docs) · [Shape](https://girardjustin1.github.io/nimbus-webflow/?path=/docs/foundations-shape--docs) · [Elevation](https://girardjustin1.github.io/nimbus-webflow/?path=/docs/foundations-elevation--docs) · [Logos](https://girardjustin1.github.io/nimbus-webflow/?path=/docs/foundations-logos--docs) · [Imagery](https://girardjustin1.github.io/nimbus-webflow/?path=/docs/foundations-imagery--docs) | The rules underneath |
 | **44** components | [Blog cards](https://girardjustin1.github.io/nimbus-webflow/?path=/docs/components-template-parts-body-blog-cards--docs) · [Navigation](https://girardjustin1.github.io/nimbus-webflow/?path=/docs/components-template-parts-navigation--docs) · [Key takeaway](https://girardjustin1.github.io/nimbus-webflow/?path=/story/components-article-components-callouts-quotes-key-takeaway--default) | The parts pages are built from |
 
-Every image is the art published on the live blog. No stock photos.
+Article art, customer quotes and headshots are what the live blog publishes. Sample people are fictional, with generated portraits.
 
 ## Sister system
 

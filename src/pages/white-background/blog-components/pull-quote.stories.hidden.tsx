@@ -22,7 +22,7 @@ export default meta;
 export const Pink: StoryObj = {
     render: () => (
         <PullQuote
-            quote="Every bid competes on the same terms. That's the whole design."
+            quote="Every bid competes on the same terms. That’s the whole design."
             attribution="Kristen Smith"
             avatarSrc="news/people/kristen-smith.jpg"
             role="Chief Product Officer, Nimbus"
@@ -39,7 +39,8 @@ export const Teal: StoryObj = {
         <PullQuote
             quote="We kept our native look and finally stopped leaving demand on the table."
             attribution="Priya Nair"
-            role="Head of Monetization, mobile publisher"
+            avatarSrc="sample-people/priya-nair.jpg"
+            role="Head of Monetization, news app"
             variant="teal"
             layout="border"
             avatarRing="teal"
@@ -51,7 +52,7 @@ export const Teal: StoryObj = {
 export const Navy: StoryObj = {
     render: () => (
         <PullQuote
-            quote="Moving to full-stack mediation aligned our monetization with the scale of our product."
+            quote="Moving to full-stack mediation helped us better align our monetization infrastructure with the scale and complexity of Tumblr’s mobile experience — and the results have been significant."
             attribution="Julia Wilson"
             avatarSrc="news/people/julia-wilson.jpg"
             role="Tumblr"
