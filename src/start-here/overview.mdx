@@ -1,8 +1,9 @@
 import { Meta } from "@storybook/addon-docs/blocks";
 import heroArt from "./art/hero-blog.jpg";
-import deviceSet from "./art/mockup-blog-device-set.jpg";
-import caseStudyMac from "./art/mockup-case-study-macbook.jpg";
-import { Cta, CtaRow, ExploreCards, Figure, Hero, Lead, Page, SectionIntro, SectionTitle, SisterSystem, StepStrip, story } from "./ui";
+import directoryDesktop from "./art/mockup-blog-directory-imac.jpg";
+import phones from "./art/mockup-blog-phones.jpg";
+import caseStudyDesktop from "./art/mockup-case-study-imac.jpg";
+import { Cta, CtaRow, ExploreCards, Figure, FigurePair, Hero, Lead, Page, SectionIntro, SectionTitle, SisterSystem, StepStrip, story } from "./ui";
 
 <Meta title="Start Here/Overview" />
 
@@ -12,7 +13,7 @@ import { Cta, CtaRow, ExploreCards, Figure, Hero, Lead, Page, SectionIntro, Sect
     eyebrow="Nimbus Blog Design"
     title="One design system for the Nimbus blog, built to ship in Webflow."
     lead="The blog directory, case studies and news for adsbynimbus.com, designed as one system and then turned into pieces an author can paste straight into Webflow."
-    chips={["3 Webflow-ready pages", "11 article layouts", "19 paste-in embeds", "100+ photos"]}
+    chips={["3 Webflow-ready pages", "11 article layouts", "19 paste-in embeds", "46 news images"]}
     art={heroArt}
     actions={
         <CtaRow>
@@ -30,9 +31,9 @@ import { Cta, CtaRow, ExploreCards, Figure, Hero, Lead, Page, SectionIntro, Sect
 </Lead>
 
 <Figure
-    src={deviceSet}
-    alt="The Nimbus blog directory on a laptop, with the Tumblr case study and the directory on two phones"
-    caption="The blog directory on desktop, with the Tumblr case study and the directory on mobile. All three are live pages in this Storybook."
+    src={directoryDesktop}
+    alt="The Nimbus blog directory on a desktop display"
+    caption="The blog directory on desktop. It is a live page in this Storybook, like every screen shown here."
 />
 
 <SectionTitle>How it came together</SectionTitle>
@@ -64,11 +65,10 @@ import { Cta, CtaRow, ExploreCards, Figure, Hero, Lead, Page, SectionIntro, Sect
     ]}
 />
 
-<Figure
-    src={caseStudyMac}
-    tone="dark"
-    alt="The Tumblr case study page on a MacBook"
-    caption="The case study layout, with metric cards over the hero image. It began as article layout 02 and was adapted for Webflow."
+<FigurePair
+    left={{ src: caseStudyDesktop, alt: "The Tumblr case study page on a desktop display", zoom: 1.32 }}
+    right={{ src: phones, alt: "The Tumblr case study and the blog directory on two phones" }}
+    caption="The case study layout, with metric cards over the hero image, on desktop and on mobile next to the directory. It began as article layout 02 and was adapted for Webflow."
 />
 
 <SectionTitle>Explore next</SectionTitle>
@@ -96,7 +96,7 @@ import { Cta, CtaRow, ExploreCards, Figure, Hero, Lead, Page, SectionIntro, Sect
             eyebrow: "Foundations",
             meta: "7 topics",
             title: "The rules underneath",
-            body: "Color, type, icons, shape, elevation, logos and the photo library that every page draws from.",
+            body: "Color, type, icons, shape, elevation, logos and the news imagery that every page draws from.",
             href: story("foundations-color--docs"),
             linkText: "Open color",
         },

@@ -34,7 +34,7 @@ const articles: WebflowArticle[] = [
         summary: "How to review the ads that actually served in your app and block surgically without sacrificing revenue.",
         href: "#",
         category: { name: "Product", href: "#" },
-        thumbnailUrl: "unsplash/abstract-technology-gradient-blue/abstract-technology-gradient-blue-r5lbaK3fDaM.jpg",
+        thumbnailUrl: "news/thumbnails/reviews.jpg",
         publishedAt: "20 Jan 2026",
         readingTime: "8 min read",
         tags: [
@@ -50,7 +50,7 @@ const articles: WebflowArticle[] = [
         summary: "In-app header bidding gave publishers a better auction. Here is how to migrate without losing fill.",
         href: "#",
         category: { name: "News", href: "#" },
-        thumbnailUrl: "unsplash/mobile-phone-app-technology/mobile-phone-app-technology-9e9PD9blAto.jpg",
+        thumbnailUrl: "news/thumbnails/unified-auction.jpg",
         publishedAt: "19 Jan 2026",
         readingTime: "8 min read",
         tags: [
@@ -65,7 +65,7 @@ const articles: WebflowArticle[] = [
         summary: "The rise of in-app bidding has been met by a rise in tools for pricing, quality, and reporting.",
         href: "#",
         category: { name: "Product", href: "#" },
-        thumbnailUrl: "unsplash/server-network-data-center/server-network-data-center-pgdaAwf6IJg.jpg",
+        thumbnailUrl: "news/thumbnails/nimbus-plus.jpg",
         publishedAt: "18 Jan 2026",
         readingTime: "8 min read",
         tags: [
@@ -79,7 +79,7 @@ const articles: WebflowArticle[] = [
         summary: "How top publishers turn floors into pricing power and set the terms the market has to beat.",
         href: "#",
         category: { name: "Case Study", href: "#" },
-        thumbnailUrl: "unsplash/advertising-billboard-city/advertising-billboard-city-bPHY2KV1Oe4.jpg",
+        thumbnailUrl: "news/thumbnails/floors.jpg",
         publishedAt: "17 Jan 2026",
         readingTime: "8 min read",
         tags: [
@@ -93,7 +93,7 @@ const articles: WebflowArticle[] = [
         summary: "Simple mental models for yield management: a floor is a dial, not a switch.",
         href: "#",
         category: { name: "Product", href: "#" },
-        thumbnailUrl: "unsplash/data-analytics-dashboard-screen/data-analytics-dashboard-screen-JKUTrJ4vK00.jpg",
+        thumbnailUrl: "news/thumbnails/discrepancy.jpg",
         publishedAt: "16 Jan 2026",
         readingTime: "8 min read",
         tags: [
@@ -108,7 +108,7 @@ const articles: WebflowArticle[] = [
         summary: "A plain-language guide to bid shading and how floors keep DSPs honest in the auction.",
         href: "#",
         category: { name: "News", href: "#" },
-        thumbnailUrl: "unsplash/programmatic-advertising/programmatic-advertising-jyoSxjUE22g.jpg",
+        thumbnailUrl: "news/thumbnails/render-rate.jpg",
         publishedAt: "15 Jan 2026",
         readingTime: "8 min read",
         tags: [
@@ -122,7 +122,7 @@ const articles: WebflowArticle[] = [
         summary: "The Dynamic Unit adapts to your app's look and UX while accepting programmatic demand in multiple formats.",
         href: "#",
         category: { name: "Announcement", href: "#" },
-        thumbnailUrl: "unsplash/mobile-phone-app-technology/mobile-phone-app-technology-w33-zg-dNL4.jpg",
+        thumbnailUrl: "news/thumbnails/dynamic-unit.jpg",
         publishedAt: "14 Jan 2026",
         readingTime: "8 min read",
         tags: [
@@ -136,7 +136,7 @@ const articles: WebflowArticle[] = [
         summary: "Ten practical tactics our ad ops team uses to lift eCPMs across geos, formats, and sizes.",
         href: "#",
         category: { name: "Product", href: "#" },
-        thumbnailUrl: "unsplash/data-analytics-dashboard-screen/data-analytics-dashboard-screen-hpjSkU2UYSU.jpg",
+        thumbnailUrl: "news/thumbnails/weatherbug.jpg",
         publishedAt: "13 Jan 2026",
         readingTime: "8 min read",
         tags: [
@@ -151,7 +151,7 @@ const articles: WebflowArticle[] = [
         summary: "Building a healthier programmatic auction does not need to be complicated. Here is where to start.",
         href: "#",
         category: { name: "News", href: "#" },
-        thumbnailUrl: "unsplash/server-network-data-center/server-network-data-center-VHmBX7FnXw0.jpg",
+        thumbnailUrl: "news/thumbnails/audiomack.jpg",
         publishedAt: "12 Jan 2026",
         readingTime: "8 min read",
         tags: [

@@ -85,8 +85,8 @@ export const RichTextElements: StoryObj = {
 
             <Block tag="Image · figure + figcaption">
                 <figure>
-                    <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?w=1200&q=80" alt="A person using a mobile app on a smartphone" />
-                    <figcaption>A publisher reviewing in-app monetization dashboards.</figcaption>
+                    <img src="news/thumbnails/dynamic-unit.jpg" alt="The Nimbus Dynamic Unit shown in three app layouts" />
+                    <figcaption>The Nimbus Dynamic Unit in three app layouts.</figcaption>
                 </figure>
             </Block>
 

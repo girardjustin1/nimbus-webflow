@@ -129,11 +129,39 @@ export const Hero = ({
 
 /* ------------------------------------------------------------------ Figure --- */
 
-/** A full-width image (a device mockup) with a caption underneath. */
-export const Figure = ({ src, alt, caption, tone = "light" }: { src: string; alt: string; caption?: ReactNode; tone?: "light" | "dark" }) => (
+/**
+ * Device mockups. The renders are 4:3 clay scenes with a wide margin around the device,
+ * on a backdrop that runs from warm white to a soft teal tint. A tile crops into the
+ * scene so the device fills it; `zoom` says how far.
+ */
+type Shot = { src: string; alt: string; zoom?: number };
+
+const MockupTile = ({ src, alt, zoom = 1, className }: Shot & { className?: string }) => (
+    <div className={cx("overflow-hidden rounded-3xl bg-[#F1F8F8] ring-1 ring-secondary ring-inset", className)}>
+        <img
+            src={src}
+            alt={alt}
+            loading="lazy"
+            className="block size-full object-cover"
+            style={zoom === 1 ? undefined : { transform: `scale(${zoom})`, transformOrigin: "49% 51%" }}
+        />
+    </div>
+);
+
+/** One full-width device mockup with a caption underneath. */
+export const Figure = ({ src, alt, caption, zoom = 1.22 }: Shot & { caption?: ReactNode }) => (
     <figure className="my-8">
-        <div className={cx("overflow-hidden rounded-3xl ring-1 ring-secondary ring-inset", tone === "dark" ? "bg-[#0a0d12]" : "bg-primary")}>
-            <img src={src} alt={alt} loading="lazy" className="block h-auto w-full" />
+        <MockupTile src={src} alt={alt} zoom={zoom} className="aspect-[16/10]" />
+        {caption && <figcaption className="mt-3 text-md text-tertiary">{caption}</figcaption>}
+    </figure>
+);
+
+/** Two device mockups side by side (stacked on small screens) under one caption. */
+export const FigurePair = ({ left, right, caption }: { left: Shot; right: Shot; caption?: ReactNode }) => (
+    <figure className="my-8">
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+            <MockupTile {...left} className="aspect-[4/3]" />
+            <MockupTile {...right} className="aspect-[4/3]" />
         </div>
         {caption && <figcaption className="mt-3 text-md text-tertiary">{caption}</figcaption>}
     </figure>

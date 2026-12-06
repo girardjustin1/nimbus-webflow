@@ -15,7 +15,7 @@ the design system for the Nimbus publisher dashboard.
 
 <p>
   <a href="https://girardjustin1.github.io/nimbus-webflow/">
-    <img src="src/start-here/art/mockup-blog-device-set.jpg" alt="The Nimbus blog directory on a laptop, with the Tumblr case study and the directory on two phones" />
+    <img src="src/start-here/art/mockup-blog-directory-imac.jpg" alt="The Nimbus blog directory on a desktop display" />
   </a>
 </p>
 
@@ -87,7 +87,8 @@ Links to the older section names (Webflow Guide, Rich Text Editor, Styles, Blog 
 Templates, Templates Components) still work. They redirect to the new pages.
 
 <p>
-  <img src="src/start-here/art/mockup-case-study-macbook.jpg" alt="The Tumblr case study page on a MacBook" />
+  <img src="src/start-here/art/mockup-case-study-imac.jpg" alt="The Tumblr case study page on a desktop display" width="49%" />
+  <img src="src/start-here/art/mockup-blog-phones.jpg" alt="The Tumblr case study and the blog directory on two phones" width="49%" />
 </p>
 
 ## 🎨 The system: brand and tokens
@@ -116,17 +117,11 @@ produce the markup an author pastes into Webflow. The matching stylesheet is
 [`blog-embeds.css`](src/webflow-embeds/blog-embeds.css). Charts draw themselves from a
 `data-config` attribute, using Chart.js and one small script.
 
-**Photos are local.** Imagery is self-hosted in `public/unsplash/`, not fetched at
-runtime. To add more:
-
-```bash
-cp .env.example .env      # then set UNSPLASH_ACCESS_KEY=...
-npm run fetch-images -- --query "programmatic advertising" --count 6
-```
-
-The script downloads the photos, records photographer credit and rebuilds the
-Foundations → Imagery gallery. Unsplash demo keys allow 50 requests an hour; the script
-prints what is left and stops before the cap.
+**Imagery is the live site's.** The thumbnails, article heroes and inline figures in
+`public/news/` are the ones published on adsbynimbus.com/news, so nothing is fetched at
+runtime. To add one, drop the file into the matching folder and list it in
+[`src/content/blog/news-images.ts`](src/content/blog/news-images.ts); it then shows up in
+the Foundations → Imagery gallery.
 
 ## 🤝 Sister system
 
@@ -166,7 +161,7 @@ src/
 │   ├── application/           # larger patterns (tabs, table, charts…)
 │   ├── foundations/           # tokens, logo, featured icons, imagery
 │   └── marketing/             # blog sections, testimonials, metrics, article components
-├── content/blog/              # Nimbus article data (typed blocks) and the photo index
+├── content/blog/              # Nimbus article data (typed blocks) and the image index
 ├── pages/
 │   ├── webflow-picks/         # the three Webflow-ready pages and the Embed Kit stories
 │   ├── blog/                  # the article renderer and layout 11
@@ -174,8 +169,7 @@ src/
 │   └── blog-pages/            # directory layouts
 ├── webflow-embeds/            # embed builders, stylesheet and charts runtime
 └── styles/                    # theme.css (brand tokens), globals, typography
-public/unsplash/               # the self-hosted photo library
-scripts/fetch-unsplash.mjs     # the Unsplash downloader
+public/news/                   # the imagery from adsbynimbus.com/news
 ```
 
 ## 📐 Conventions

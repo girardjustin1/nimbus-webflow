@@ -1,16 +1,16 @@
-import { unsplashImages } from "@/content/blog/unsplash-images";
+import { newsThumbnails } from "@/content/blog/news-images";
 
-/** Deterministically pick a downloaded Unsplash image from the caption, so the
+/** Deterministically pick a news thumbnail from the caption, so the
  *  same idea always shows the same image (no hydration mismatch). */
 const pickImage = (seed: string) => {
-    if (unsplashImages.length === 0) return null;
+    if (newsThumbnails.length === 0) return null;
     let hash = 0;
     for (let i = 0; i < seed.length; i++) hash = (hash * 31 + seed.charCodeAt(i)) >>> 0;
-    return unsplashImages[hash % unsplashImages.length];
+    return newsThumbnails[hash % newsThumbnails.length];
 };
 
-/** Imagery-idea block — fills with a locally-hosted Unsplash image (falls back to a
- *  #84D7D9 block if the image library is empty), plus a caption describing the suggested art. */
+/** Imagery-idea block: fills with art from the Nimbus news imagery (falls back to a
+ *  #84D7D9 block if the list is empty), plus a caption describing the suggested art. */
 export const ImageryIdea = ({ caption, ratio = "16/9" }: { caption: string; ratio?: string }) => {
     const image = pickImage(caption);
 
