@@ -298,7 +298,7 @@ export const enriched11: NimbusArticle = {
 
 /**
  * The Tumblr case study, adapted from the live page at
- * https://www.adsbynimbus.com/tumblr-case-study into the Nimbus article
+ * https://www.nimbus.co/tumblr-case-study into the Nimbus article
  * content model. Renders through the Case Studies template (BlogPost02).
  */
 export const tumblrCaseStudy: NimbusArticle = {
@@ -309,7 +309,7 @@ export const tumblrCaseStudy: NimbusArticle = {
     summary:
         "Tumblr achieved a 42% combined revenue lift and an 87% rCPM increase across iOS and Android after migrating from a layered auction to Nimbus full-stack mediation. Here's how unified auction dynamics drove the results.",
     category: { name: "Case Study: Tumblr", href: "#" },
-    author: { name: "Nimbus Ad Ops", href: "#", avatarUrl: "https://i.pravatar.cc/150?img=15" },
+    author: { name: "Nimbus Ad Ops", href: "#" },
     publishedAt: "19 May 2026",
     readingTime: "6 min read",
     thumbnailUrl: "news/thumbnails/tumblr.jpg",
@@ -376,6 +376,7 @@ export const tumblrCaseStudy: NimbusArticle = {
             avatarRing: "pink",
             text: "Moving to full-stack mediation helped us better align our monetization infrastructure with the scale and complexity of Tumblr's mobile experience — and the results have been significant.",
             attribution: "Julia Wilson",
+            avatarSrc: "news/people/julia-wilson.jpg",
             role: "Tumblr",
         },
         { type: "heading", text: "The results: post-migration vs. legacy", divider: true },
@@ -409,6 +410,7 @@ export const tumblrCaseStudy: NimbusArticle = {
             avatarRing: "pink",
             text: "We quickly unlocked incremental demand without needing deep partner integrations, and the reporting pipelines were easy to set up.",
             attribution: "Carolina Wagner",
+            avatarSrc: "news/people/carolina-wagner.jpg",
             role: "Tumblr",
         },
         {
@@ -659,6 +661,7 @@ export const enrichedPrebid: NimbusArticle = {
             avatarRing: "pink",
             text: "Most stacks add demand by adding architecture — another SDK, another wrapper, another auction running quietly off to the side. That's backwards. Every bid competes on the same terms. That's the whole design.",
             attribution: "Kristen Smith",
+            avatarSrc: "news/people/kristen-smith.jpg",
             role: "Chief Product Officer, Nimbus",
         },
         { type: "heading", text: "Activating Prebid Server demand", divider: true },

@@ -36,6 +36,8 @@ export type BlogBlock =
 /** An Article (for cards) enriched with a slug + full body (for post pages). */
 export type NimbusArticle = Article & {
     slug: string;
+    /** Byline for post templates. Cards do not show an author. */
+    author: { href: string; name: string; avatarUrl?: string };
     /** Hero image for post templates — curated to match the article's title/topic. */
     heroImage: string;
     heroImageAlt: string;
@@ -45,7 +47,6 @@ export type NimbusArticle = Article & {
 const AUTHOR = {
     href: "#",
     name: "Nimbus Ad Ops",
-    avatarUrl: "https://i.pravatar.cc/150?img=15",
 };
 
 export const nimbusArticles: NimbusArticle[] = [
@@ -387,7 +388,8 @@ export const nimbusArticles: NimbusArticle[] = [
             {
                 type: "quote",
                 text: "Most stacks add demand by adding architecture — another SDK, another wrapper, another auction running quietly off to the side. That's backwards. The job is to let more demand compete without making the system heavier or less fair. Every bid competes on the same terms. That's the whole design.",
-                attribution: "Kristen Smith, Chief Product Officer, Nimbus", avatarSrc: "https://i.pravatar.cc/150?img=47",
+                attribution: "Kristen Smith, Chief Product Officer, Nimbus",
+                avatarSrc: "news/people/kristen-smith.jpg",
             },
             { type: "heading", text: "Activating Prebid Server demand" },
             {

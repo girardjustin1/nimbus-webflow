@@ -17,15 +17,15 @@ const TwitterIcon = () => (
 );
 
 /**
- * Nimbus site footer — matches adsbynimbus.com:
+ * Nimbus site footer — matches nimbus.co:
  * navy (#0f3151, the brand "blue-darkest") background, a centered "Follow us"
  * row with the Twitter icon, then a copyright + legal links line
  * (Security & SOC II Compliance • Privacy Policy).
  */
 export const NimbusFooter = ({
     twitterHref = "https://twitter.com/intent/follow?screen_name=adsbynimbus",
-    securityHref = "https://www.adsbynimbus.com/security-compliance",
-    privacyHref = "https://www.adsbynimbus.com/privacy-policy",
+    securityHref = "https://www.nimbus.co/security-compliance",
+    privacyHref = "https://www.nimbus.co/privacy-policy",
     className,
 }: NimbusFooterProps) => (
     <footer className={cx("w-full self-stretch bg-[#0f3151] px-6 py-10 text-white", className)}>

@@ -50,7 +50,7 @@ export const WebflowPicksNews = ({ article }: { article: NimbusArticle }) => (
 
         <SectionDivider />
 
-        <FromTheBlog />
+        <FromTheBlog currentTitle={article.title} />
 
         <NimbusFooter />
     </div>

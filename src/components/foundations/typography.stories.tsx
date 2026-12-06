@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 
 /**
- * The Nimbus type system, mirrored from adsbynimbus.com. Proxima Nova throughout.
+ * The Nimbus type system, mirrored from nimbus.co. Proxima Nova throughout.
  * Class names are full literal strings so Tailwind v4's scanner generates them.
  */
 const meta = {
@@ -43,7 +43,7 @@ export const TypeScale: Story = {
         <div className="flex flex-col gap-10 bg-[#f9f7f3] p-8 text-primary">
             <div className="flex flex-col gap-2">
                 <h2 className="text-[33px] font-extrabold text-[#181d27]">Nimbus typography</h2>
-                <p className="text-[18px] text-[#535862]">Proxima Nova. Named styles pulled from adsbynimbus.com.</p>
+                <p className="text-[18px] text-[#535862]">Proxima Nova. Named styles pulled from nimbus.co.</p>
             </div>
 
             <section className="flex flex-col">

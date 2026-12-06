@@ -73,10 +73,10 @@ const enriched07: NimbusArticle = {
         },
         {
             type: "quote",
-            text: "You shouldn't have to choose between an ad that fits your app and an auction that actually fills. The Dynamic Unit is built so you never trade a native feel for demand.",
+            text: "Most stacks add demand by adding architecture — another SDK, another wrapper, another auction running quietly off to the side. That’s backwards. The job is to let more demand compete without making the system heavier or less fair. Bringing Prebid Server demand into the unified auction, server-side, with no preferred treatment for any source, is the version of this that respects both the publisher’s app and the integrity of the auction. Every bid competes on the same terms. That’s the whole design.",
             attribution: "Kristen Smith",
+            avatarSrc: "news/people/kristen-smith.jpg",
             role: "Chief Product Officer, Nimbus",
-            avatarSrc: "https://i.pravatar.cc/150?img=47",
             variant: "navy",
             layout: "card",
         },

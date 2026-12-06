@@ -27,3 +27,6 @@ dist-ssr
 
 *storybook.log
 storybook-static
+
+# Local reference material: raw downloads and mockup drafts, kept out of the repository
+references/

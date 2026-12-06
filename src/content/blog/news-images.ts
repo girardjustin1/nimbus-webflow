@@ -1,5 +1,5 @@
-/** The imagery published on adsbynimbus.com/news, copied into /public/news. Generated list: keep it in step with that folder. */
-export type NewsImageGroup = "Thumbnails" | "Article heroes" | "Inline figures";
+/** The imagery published on nimbus.co/news, copied into /public/news. Generated list: keep it in step with that folder. */
+export type NewsImageGroup = "Thumbnails" | "Article heroes" | "Inline figures" | "Quoted people";
 
 export interface NewsImage {
     /** File name without its extension, e.g. "floors". */
@@ -60,6 +60,9 @@ export const newsImages: NewsImage[] = [
     { slug: "render-rate-dashboard", group: "Inline figures", file: "news/inline/render-rate-dashboard.png", label: "Render rate dashboard", alt: "A Nimbus report of wins, impressions and render rate", width: 1084, height: 688 },
     { slug: "unified-auction-vs-waterfall", group: "Inline figures", file: "news/inline/unified-auction-vs-waterfall.png", label: "Unified auction vs. waterfall", alt: "A waterfall auction passing a request from partner to partner against a $3.00 floor", width: 541, height: 376 },
     { slug: "unified-auction", group: "Inline figures", file: "news/inline/unified-auction.png", label: "Unified auction diagram", alt: "Four partners bidding at once against a $3.00 floor, with the highest bid winning", width: 489, height: 376 },
+    { slug: "kristen-smith", group: "Quoted people", file: "news/people/kristen-smith.jpg", label: "Kristen Smith, Nimbus", alt: "Kristen Smith, Chief Product Officer at Nimbus", width: 255, height: 256 },
+    { slug: "julia-wilson", group: "Quoted people", file: "news/people/julia-wilson.jpg", label: "Julia Wilson, Tumblr", alt: "Julia Wilson of Tumblr", width: 128, height: 128 },
+    { slug: "carolina-wagner", group: "Quoted people", file: "news/people/carolina-wagner.jpg", label: "Carolina Wagner, Tumblr", alt: "Carolina Wagner of Tumblr", width: 128, height: 128 },
 ];
 
 /** The card-sized art, one per article. */

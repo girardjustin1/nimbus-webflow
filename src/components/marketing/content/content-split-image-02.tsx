@@ -2,6 +2,7 @@ import { Check, Copy01 } from "@untitledui/icons";
 import { Button } from "@/components/base/buttons/button";
 import { Facebook, LinkedIn, X } from "@/components/foundations/social-icons";
 import { useClipboard } from "@/hooks/use-clipboard";
+import { Avatar } from "@/components/base/avatar/avatar";
 
 export const ContentSplitImage02 = () => {
     const { copied, copy } = useClipboard();
@@ -18,7 +19,7 @@ export const ContentSplitImage02 = () => {
                             the terms the market has to beat.
                         </p>
                         <div className="mt-8 flex items-center gap-3 md:mt-12">
-                            <img src="https://i.pravatar.cc/150?img=15" className="size-12 rounded-full object-cover" alt="Nimbus Ad Ops" />
+                            <Avatar alt="Nimbus Ad Ops" size="lg" />
                             <div>
                                 <p className="text-md font-semibold text-primary">Nimbus Ad Ops</p>
                                 <p className="text-md text-tertiary">Yield</p>

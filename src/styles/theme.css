@@ -125,7 +125,7 @@
     --color-alpha-white: rgb(255 255 255);
     --color-alpha-black: rgb(0 0 0);
 
-    /* Nimbus teal — derived from adsbynimbus.com. Signature #08c6c7 = brand-500;
+    /* Nimbus teal — derived from nimbus.co. Signature #08c6c7 = brand-500;
        darker steps matched to the site (#23a6a9, #19676c). brand-600 is the
        primary/button color, chosen dark enough for accessible white text. */
     --color-brand-50: rgb(235 252 252);

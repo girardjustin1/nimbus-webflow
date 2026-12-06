@@ -10,8 +10,8 @@ const reviews = [
         quote: "Most stacks add demand by adding architecture — another SDK, another wrapper, another auction off to the side. That's backwards. Every bid competes on the same terms.",
         author: {
             name: "Kristen Smith",
+            avatarUrl: "news/people/kristen-smith.jpg",
             role: "Chief Product Officer",
-            avatarUrl: "https://i.pravatar.cc/150?img=47",
         },
     },
     {
@@ -21,7 +21,6 @@ const reviews = [
         author: {
             name: "Dana Whitfield",
             role: "Head of Monetization",
-            avatarUrl: "https://i.pravatar.cc/150?img=32",
         },
     },
     {
@@ -31,7 +30,6 @@ const reviews = [
         author: {
             name: "Marcus Bell",
             role: "Ad Operations Lead",
-            avatarUrl: "https://i.pravatar.cc/150?img=12",
         },
     },
     {
@@ -41,7 +39,6 @@ const reviews = [
         author: {
             name: "Priya Nair",
             role: "VP Revenue",
-            avatarUrl: "https://i.pravatar.cc/150?img=45",
         },
     },
     {
@@ -51,7 +48,6 @@ const reviews = [
         author: {
             name: "Nimbus Ad Ops",
             role: "Yield",
-            avatarUrl: "https://i.pravatar.cc/150?img=15",
         },
     },
 ];

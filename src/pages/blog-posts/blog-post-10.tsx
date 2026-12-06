@@ -8,6 +8,7 @@ import { nimbusArticles, type NimbusArticle } from "@/content/blog/nimbus-articl
 import { NimbusFooter } from "@/components/marketing/nimbus-footer";
 import { SectionDivider } from "@/components/shared-assets/section-divider";
 import { useClipboard } from "@/hooks/use-clipboard";
+import { Avatar } from "@/components/base/avatar/avatar";
 
 
 
@@ -24,7 +25,7 @@ const ContentLargeImage02 = ({ article }: { article: NimbusArticle }) => {
                     <p className="mt-4 text-lg text-tertiary md:mt-6 md:text-xl">{article.summary}</p>
 
                     <div className="mt-8 flex items-center gap-4">
-                        <img src={article.author.avatarUrl} alt={article.author.name} className="size-14 rounded-full object-cover" />
+                        <Avatar src={article.author.avatarUrl} alt={article.author.name} size="xl" />
                         <div>
                             <p className="text-lg font-semibold text-primary">{article.author.name}</p>
                             <p className="text-md text-tertiary">{article.publishedAt}</p>

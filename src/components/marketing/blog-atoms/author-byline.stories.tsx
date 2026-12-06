@@ -6,7 +6,7 @@ const meta = {
     component: AuthorByline,
     parameters: { layout: "centered" },
     tags: ["autodocs"],
-    args: { name: "Nimbus Ad Ops", meta: "14 Jul 2026", avatarSrc: "https://i.pravatar.cc/150?img=15", size: "md" },
+    args: { name: "Nimbus Ad Ops", meta: "14 Jul 2026", size: "md" },
     argTypes: { size: { control: "inline-radio", options: ["sm", "md", "lg"] } },
 } satisfies Meta<typeof AuthorByline>;
 

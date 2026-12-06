@@ -24,6 +24,7 @@ export const Pink: StoryObj = {
         <PullQuote
             quote="Every bid competes on the same terms. That's the whole design."
             attribution="Kristen Smith"
+            avatarSrc="news/people/kristen-smith.jpg"
             role="Chief Product Officer, Nimbus"
             variant="pink"
             layout="border"
@@ -52,6 +53,7 @@ export const Navy: StoryObj = {
         <PullQuote
             quote="Moving to full-stack mediation aligned our monetization with the scale of our product."
             attribution="Julia Wilson"
+            avatarSrc="news/people/julia-wilson.jpg"
             role="Tumblr"
             variant="navy"
             layout="border"

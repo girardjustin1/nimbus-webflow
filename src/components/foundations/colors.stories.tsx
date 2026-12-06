@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 
 /**
- * The Nimbus palette, mirrored from adsbynimbus.com and mapped onto the theme
+ * The Nimbus palette, mirrored from nimbus.co and mapped onto the theme
  * tokens in `src/styles/theme.css` (brand = Nimbus teal).
  */
 const meta = {
@@ -50,7 +50,7 @@ const Section = ({ title, desc, children }: { title: string; desc?: string; chil
     </section>
 );
 
-// Exact Nimbus colors sampled from adsbynimbus.com.
+// Exact Nimbus colors sampled from nimbus.co.
 const TEAL = [
     { hex: "#f1fcfb", label: "Teal 50" },
     { hex: "#cef4f4", label: "Teal 100" },

@@ -1,6 +1,5 @@
 import type { ComponentProps } from "react";
 import { ArrowUpRight } from "@untitledui/icons";
-import { Avatar } from "@/components/base/avatar/avatar";
 import { BadgeGroup } from "@/components/base/badges/badge-groups";
 import { Badge, type BadgeColor } from "@/components/base/badges/badges";
 import { Button } from "@/components/base/buttons/button";
@@ -15,11 +14,6 @@ export type Article = {
     category: {
         href: string;
         name: string;
-    };
-    author: {
-        href: string;
-        name: string;
-        avatarUrl: string;
     };
     publishedAt: string;
     readingTime: string;
@@ -60,21 +54,7 @@ export const Simple01Vertical = ({ article, imageClassName }: { article: Article
                 </div>
             </div>
 
-            <div className="flex gap-2">
-                <a href={article.author.href} tabIndex={-1} className="flex">
-                    <Avatar border focusable alt={article.author.name} src={article.author.avatarUrl} size="md" />
-                </a>
-
-                <div>
-                    <a
-                        href={article.author.href}
-                        className="block rounded-xs text-sm font-semibold text-primary outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2"
-                    >
-                        {article.author.name}
-                    </a>
-                    <time className="block text-sm text-tertiary">{article.publishedAt}</time>
-                </div>
-            </div>
+            <time className="block text-sm text-tertiary">{article.publishedAt}</time>
         </div>
     </article>
 );
@@ -118,21 +98,7 @@ export const Simple02Vertical = ({
                 </div>
             </div>
 
-            <div className="flex gap-2">
-                <a href={article.author.href} tabIndex={-1} className="flex">
-                    <Avatar border focusable alt={article.author.name} src={article.author.avatarUrl} size="md" />
-                </a>
-
-                <div>
-                    <a
-                        href={article.author.href}
-                        className="block rounded-xs text-sm font-semibold text-primary outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2"
-                    >
-                        {article.author.name}
-                    </a>
-                    <time className="block text-sm text-tertiary">{article.publishedAt}</time>
-                </div>
-            </div>
+            <time className="block text-sm text-tertiary">{article.publishedAt}</time>
         </div>
     </article>
 );
@@ -163,9 +129,7 @@ export const Simple03Vertical = ({
 
         <div className="flex flex-col gap-6">
             <div className="flex flex-col items-start gap-2">
-                <p className="text-sm font-semibold text-brand-secondary">
-                    {article.author.name} • <time>{article.publishedAt}</time>
-                </p>
+                <p className="text-sm font-semibold text-brand-secondary"><time>{article.publishedAt}</time></p>
                 <div className="flex w-full flex-col gap-1">
                     <a
                         href={article.category.href}
@@ -210,15 +174,7 @@ export const Simple04Vertical = ({ article, imageClassName, className }: { artic
             </a>
             <div className="absolute inset-x-0 bottom-0 overflow-hidden bg-linear-to-b from-transparent to-black/40">
                 <div className="relative flex items-start justify-between bg-alpha-white/30 p-4 backdrop-blur-md before:absolute before:inset-x-0 before:top-0 before:h-px before:bg-alpha-white/30 md:p-5">
-                    <div>
-                        <a
-                            href={article.author.href}
-                            className="block rounded-xs text-sm font-semibold text-white outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2"
-                        >
-                            {article.author.name}
-                        </a>
-                        <time className="block text-sm text-white">{article.publishedAt}</time>
-                    </div>
+                    <time className="block text-sm text-white">{article.publishedAt}</time>
                     <a
                         href={article.category.href}
                         className="rounded-xs text-sm font-semibold text-white outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2"
@@ -277,21 +233,7 @@ export const Simple01Horizontal = ({ article, imageClassName }: { article: Artic
                 </div>
             </div>
 
-            <div className="flex gap-2">
-                <a href={article.author.href} tabIndex={-1} className="flex">
-                    <Avatar border focusable alt={article.author.name} src={article.author.avatarUrl} size="md" />
-                </a>
-
-                <div>
-                    <a
-                        href={article.author.href}
-                        className="block rounded-xs text-sm font-semibold text-primary outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2"
-                    >
-                        {article.author.name}
-                    </a>
-                    <time className="block text-sm text-tertiary">{article.publishedAt}</time>
-                </div>
-            </div>
+            <time className="block text-sm text-tertiary">{article.publishedAt}</time>
         </div>
     </article>
 );
@@ -327,21 +269,7 @@ export const Simple02Horizontal = ({ article }: { article: Article }) => (
                 </div>
             </div>
 
-            <div className="flex gap-2">
-                <a href={article.author.href} tabIndex={-1} className="flex">
-                    <Avatar border focusable alt={article.author.name} src={article.author.avatarUrl} size="md" />
-                </a>
-
-                <div>
-                    <a
-                        href={article.author.href}
-                        className="block rounded-xs text-sm font-semibold text-primary outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2"
-                    >
-                        {article.author.name}
-                    </a>
-                    <time className="block text-sm text-tertiary">{article.publishedAt}</time>
-                </div>
-            </div>
+            <time className="block text-sm text-tertiary">{article.publishedAt}</time>
         </div>
     </article>
 );
@@ -362,12 +290,7 @@ export const Simple03Horizontal = ({ article, imageClassName }: { article: Artic
 
         <div className="flex flex-col gap-5">
             <div className="flex flex-col gap-2">
-                <p className="text-sm font-semibold text-brand-secondary">
-                    <a href={article.author.href} className="rounded-xs outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2">
-                        {article.author.name}
-                    </a>{" "}
-                    • <time>{article.publishedAt}</time>
-                </p>
+                <p className="text-sm font-semibold text-brand-secondary"><time>{article.publishedAt}</time></p>
                 <div className="flex flex-col gap-1">
                     <a
                         href={article.href}
@@ -409,15 +332,7 @@ export const Simple04Horizontal = ({ article }: { article: Article }) => (
             </a>
             <div className="absolute inset-x-0 bottom-0 overflow-hidden bg-linear-to-b from-transparent to-black/40">
                 <div className="relative flex items-start justify-between bg-alpha-white/30 p-4 backdrop-blur-md before:absolute before:inset-x-0 before:top-0 before:h-px before:bg-alpha-white/30">
-                    <div>
-                        <a
-                            href={article.author.href}
-                            className="block rounded-xs text-sm font-semibold text-white outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2"
-                        >
-                            {article.author.name}
-                        </a>
-                        <time className="block text-sm text-white">{article.publishedAt}</time>
-                    </div>
+                    <time className="block text-sm text-white">{article.publishedAt}</time>
                     <a
                         href={article.category.href}
                         className="rounded-xs text-sm font-semibold text-white outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2"
@@ -471,21 +386,7 @@ export const CardFullWidthImage01Vertical = ({ article }: { article: Article }) 
                 </div>
             </div>
 
-            <div className="flex gap-2">
-                <a href={article.author.href} tabIndex={-1} className="flex">
-                    <Avatar border focusable alt={article.author.name} src={article.author.avatarUrl} size="md" />
-                </a>
-
-                <div>
-                    <a
-                        href={article.author.href}
-                        className="block rounded-xs text-sm font-semibold text-primary outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2"
-                    >
-                        {article.author.name}
-                    </a>
-                    <time className="block text-sm text-tertiary">{article.publishedAt}</time>
-                </div>
-            </div>
+            <time className="block text-sm text-tertiary">{article.publishedAt}</time>
         </div>
     </article>
 );
@@ -517,21 +418,7 @@ export const CardFullWidthImage02Vertical = ({ article }: { article: Article }) 
                 </div>
             </div>
 
-            <div className="flex gap-2">
-                <a href={article.author.href} tabIndex={-1} className="flex">
-                    <Avatar border focusable alt={article.author.name} src={article.author.avatarUrl} size="md" />
-                </a>
-
-                <div>
-                    <a
-                        href={article.author.href}
-                        className="block rounded-xs text-sm font-semibold text-primary outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2"
-                    >
-                        {article.author.name}
-                    </a>
-                    <time className="block text-sm text-tertiary">{article.publishedAt}</time>
-                </div>
-            </div>
+            <time className="block text-sm text-tertiary">{article.publishedAt}</time>
         </div>
     </article>
 );
@@ -548,9 +435,7 @@ export const CardFullWidthImage03Vertical = ({ article }: { article: Article }) 
 
         <div className="flex flex-col gap-6 px-5 pt-5 pb-6 md:p-6">
             <div className="flex flex-col gap-2">
-                <p className="text-sm font-semibold text-brand-secondary">
-                    {article.author.name} • <time>{article.publishedAt}</time>
-                </p>
+                <p className="text-sm font-semibold text-brand-secondary"><time>{article.publishedAt}</time></p>
                 <div className="flex flex-col gap-1">
                     <a
                         href={article.href}
@@ -588,15 +473,7 @@ export const CardFullWidthImage04Vertical = ({ article }: { article: Article }) 
             </a>
             <div className="absolute inset-x-0 bottom-0 overflow-hidden bg-linear-to-b from-transparent to-black/40">
                 <div className="relative flex items-start justify-between bg-alpha-white/30 p-4 backdrop-blur-md before:absolute before:inset-x-0 before:top-0 before:h-px before:bg-alpha-white/30 md:p-6">
-                    <div>
-                        <a
-                            href={article.author.href}
-                            className="block rounded-xs text-sm font-semibold text-white outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2"
-                        >
-                            {article.author.name}
-                        </a>
-                        <time className="block text-sm text-white">{article.publishedAt}</time>
-                    </div>
+                    <time className="block text-sm text-white">{article.publishedAt}</time>
                     <a
                         href={article.category.href}
                         className="rounded-xs text-sm font-semibold text-white outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2"
@@ -650,21 +527,7 @@ export const CardFullWidthImage01Horizontal = ({ article }: { article: Article }
                 </div>
             </div>
 
-            <div className="flex gap-2">
-                <a href={article.author.href} tabIndex={-1} className="flex">
-                    <Avatar border focusable alt={article.author.name} src={article.author.avatarUrl} size="md" />
-                </a>
-
-                <div>
-                    <a
-                        href={article.author.href}
-                        className="block rounded-xs text-sm font-semibold text-primary outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2"
-                    >
-                        {article.author.name}
-                    </a>
-                    <time className="block text-sm text-tertiary">{article.publishedAt}</time>
-                </div>
-            </div>
+            <time className="block text-sm text-tertiary">{article.publishedAt}</time>
         </div>
     </article>
 );
@@ -695,21 +558,7 @@ export const CardFullWidthImage02Horizontal = ({ article }: { article: Article }
                 </div>
             </div>
 
-            <div className="flex gap-2">
-                <a href={article.author.href} tabIndex={-1} className="flex">
-                    <Avatar border focusable alt={article.author.name} src={article.author.avatarUrl} size="md" />
-                </a>
-
-                <div>
-                    <a
-                        href={article.author.href}
-                        className="block rounded-xs text-sm font-semibold text-primary outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2"
-                    >
-                        {article.author.name}
-                    </a>
-                    <time className="block text-sm text-tertiary">{article.publishedAt}</time>
-                </div>
-            </div>
+            <time className="block text-sm text-tertiary">{article.publishedAt}</time>
         </div>
     </article>
 );
@@ -726,9 +575,7 @@ export const CardFullWidthImage03Horizontal = ({ article }: { article: Article }
 
         <div className="flex flex-col gap-6 px-5 pt-5 pb-6 md:p-6">
             <div className="flex flex-col gap-2">
-                <p className="text-sm font-semibold text-brand-secondary">
-                    {article.author.name} • <time>{article.publishedAt}</time>
-                </p>
+                <p className="text-sm font-semibold text-brand-secondary"><time>{article.publishedAt}</time></p>
                 <div className="flex flex-col gap-1">
                     <a
                         href={article.href}
@@ -765,15 +612,7 @@ export const CardFullWidthImage04Horizontal = ({ article }: { article: Article }
             </a>
             <div className="absolute inset-x-0 bottom-0 overflow-hidden bg-linear-to-b from-transparent to-black/40">
                 <div className="relative flex items-start justify-between bg-alpha-white/30 p-4 backdrop-blur-md before:absolute before:inset-x-0 before:top-0 before:h-px before:bg-alpha-white/30 md:p-6">
-                    <div>
-                        <a
-                            href={article.author.href}
-                            className="block rounded-xs text-sm font-semibold text-white outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2"
-                        >
-                            {article.author.name}
-                        </a>
-                        <time className="block text-sm text-white">{article.publishedAt}</time>
-                    </div>
+                    <time className="block text-sm text-white">{article.publishedAt}</time>
                     <a
                         href={article.category.href}
                         className="rounded-xs text-sm font-semibold text-white outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2"
