@@ -1,6 +1,7 @@
 import { type FC, type ReactNode, useState } from "react";
 import { User01 } from "@untitledui/icons";
 import { cx } from "@/utils/cx";
+import { getInitials } from "@/utils/get-initials";
 import { AvatarOnlineIndicator, VerifiedTick } from "./base-components";
 import { AvatarCount } from "./base-components/avatar-count";
 
@@ -109,7 +110,17 @@ export const Avatar = ({
             return <PlaceholderIcon className={cx("text-fg-quaternary", styles[size].icon)} />;
         }
 
-        return placeholder || <User01 className={cx("text-fg-quaternary", styles[size].icon)} />;
+        if (placeholder) {
+            return placeholder;
+        }
+
+        // No image, initials or placeholder was given: derive initials from the name in `alt` before falling back to the generic icon.
+        const derivedInitials = alt ? getInitials(alt) : "";
+        if (derivedInitials) {
+            return <span className={cx("text-quaternary", styles[size].initials)}>{derivedInitials}</span>;
+        }
+
+        return <User01 className={cx("text-fg-quaternary", styles[size].icon)} />;
     };
 
     const renderBadgeContent = () => {

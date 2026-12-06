@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 import { type NewsImage, type NewsImageGroup, newsImages } from "@/content/blog/news-images";
 
 /**
- * The imagery published on adsbynimbus.com/news: the card thumbnails, the article
+ * The imagery published on nimbus.co/news: the card thumbnails, the article
  * heroes (the same art with a label and, for case studies, metric cards) and the
  * figures used inside articles. Files live in /public/news.
  */
@@ -19,6 +19,7 @@ const groups: { name: NewsImageGroup; note: string; columns: string }[] = [
     { name: "Thumbnails", note: "One per article, for cards and the directory.", columns: "sm:grid-cols-2 lg:grid-cols-3" },
     { name: "Article heroes", note: "The thumbnail art with its label, shown at the top of an article.", columns: "sm:grid-cols-2 lg:grid-cols-3" },
     { name: "Inline figures", note: "Diagrams and screenshots used inside articles.", columns: "sm:grid-cols-2 lg:grid-cols-4" },
+    { name: "Quoted people", note: "Headshots the live site shows next to quotes. Use them only for that person’s own words.", columns: "grid-cols-3! sm:grid-cols-4! lg:grid-cols-6!" },
 ];
 
 const Tile = ({ image, contain }: { image: NewsImage; contain?: boolean }) => (

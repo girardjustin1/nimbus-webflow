@@ -16,11 +16,6 @@ type Article = {
         href: string;
         name: string;
     };
-    author: {
-        href: string;
-        name: string;
-        avatarUrl: string;
-    };
     publishedAt: string;
     readingTime: string;
     tags: Array<{ name: string; color: BadgeColor<"color">; href: string }>;
@@ -30,143 +25,135 @@ type Article = {
 const articles: Article[] = [
     {
         id: "article-1",
-        title: "Ad quality review best practices",
-        summary: "How to review the ads that actually served in your app and block surgically without sacrificing revenue.",
+        title: "Your Reviews Are Part of Your Revenue: How Nimbus Approaches Ad Quality",
+        summary: "A one-star review can cost more than the ad earned. How Nimbus approaches ad quality: creative validation, surgical blocking, and revenue-aware decisions.",
         href: "#",
-        category: { name: "Design", href: "#" },
+        category: { name: "Product", href: "#" },
         thumbnailUrl: "news/thumbnails/reviews.jpg",
-        publishedAt: "20 Jan 2026",
-        readingTime: "8 min read",
-        author: { name: "Jordan Kim", href: "#", avatarUrl: "https://www.untitledui.com/images/avatars/olivia-rhye?fm=webp&q=80" },
+        publishedAt: "July 2026",
+        readingTime: "5 min read",
         tags: [
-            { name: "Design", color: "brand", href: "#" },
-            { name: "Research", color: "indigo", href: "#" },
-            { name: "Presentation", color: "pink", href: "#" },
+            { name: "Quality", color: "brand", href: "#" },
+            { name: "Publishers", color: "indigo", href: "#" },
+            { name: "Retention", color: "pink", href: "#" },
         ],
         isFeatured: true,
     },
     {
-        id: "article-2",
-        title: "Migrating to in-app header bidding 101",
-        summary: "In-app header bidding gave publishers a better auction. Here is how to migrate without losing fill.",
+        id: "article-8",
+        title: "How Audiomack Redesigned Mobile Monetization with Nimbus’ Dynamic Unit",
+        summary: "Audiomack unlocked ~10% incremental revenue on placements standard formats couldn’t serve with the Nimbus Dynamic Unit.",
         href: "#",
-        category: { name: "Product", href: "#" },
-        thumbnailUrl: "news/thumbnails/unified-auction.jpg",
-
-        publishedAt: "19 Jan 2026",
+        category: { name: "Case Studies", href: "#" },
+        thumbnailUrl: "news/thumbnails/audiomack.jpg",
+        publishedAt: "August 2026",
         readingTime: "8 min read",
-        author: { name: "Marcus Bell", href: "#", avatarUrl: "https://www.untitledui.com/images/avatars/phoenix-baker?fm=webp&q=80" },
         tags: [
-            { name: "Product", color: "sky", href: "#" },
-            { name: "Tools", color: "pink", href: "#" },
-            { name: "SaaS", color: "pink", href: "#" },
-        ],
-    },
-    {
-        id: "article-3",
-        title: "Building your in-app bidding stack",
-        summary: "The rise of in-app bidding has been met by a rise in tools for pricing, quality, and reporting.",
-        href: "#",
-        category: { name: "Programmatic", href: "#" },
-        thumbnailUrl: "news/thumbnails/nimbus-plus.jpg",
-        publishedAt: "18 Jan 2026",
-        readingTime: "8 min read",
-        author: { name: "Elena Vasquez", href: "#", avatarUrl: "https://www.untitledui.com/images/avatars/lana-steiner?fm=webp&q=80" },
-        tags: [
-            { name: "Ad Tech", color: "success", href: "#" },
-            { name: "Tools", color: "pink", href: "#" },
-        ],
-    },
-    {
-        id: "article-3.5",
-        title: "Yield management mental models",
-        summary: "Simple mental models for yield management: a floor is a dial, not a switch.",
-        href: "#",
-        category: { name: "Product", href: "#" },
-        thumbnailUrl: "news/thumbnails/discrepancy.jpg",
-        publishedAt: "17 Jan 2026",
-        readingTime: "8 min read",
-        author: { name: "Priya Nair", href: "#", avatarUrl: "https://www.untitledui.com/images/avatars/demi-wilkinson?fm=webp&q=80" },
-        tags: [
-            { name: "Leadership", color: "brand", href: "#" },
-            { name: "Management", color: "slate", href: "#" },
-        ],
-    },
-    {
-        id: "article-4",
-        title: "Yield management mental models",
-        summary: "Simple mental models for yield management: a floor is a dial, not a switch.",
-        href: "#",
-        category: { name: "Product", href: "#" },
-        thumbnailUrl: "news/thumbnails/discrepancy.jpg",
-        publishedAt: "16 Jan 2026",
-        readingTime: "8 min read",
-        author: { name: "Priya Nair", href: "#", avatarUrl: "https://www.untitledui.com/images/avatars/demi-wilkinson?fm=webp&q=80" },
-        tags: [
-            { name: "Product", color: "sky", href: "#" },
-            { name: "Research", color: "indigo", href: "#" },
-            { name: "Frameworks", color: "orange", href: "#" },
-        ],
-    },
-    {
-        id: "article-5",
-        title: "What is bid shading?",
-        summary: "A plain-language guide to bid shading and how floors keep DSPs honest in the auction.",
-        href: "#",
-        category: { name: "Design", href: "#" },
-        thumbnailUrl: "news/thumbnails/render-rate.jpg",
-        publishedAt: "15 Jan 2026",
-        readingTime: "8 min read",
-        author: { name: "Sofia Reyes", href: "#", avatarUrl: "https://www.untitledui.com/images/avatars/candice-wu?fm=webp&q=80" },
-        tags: [
-            { name: "Design", color: "brand", href: "#" },
-            { name: "Research", color: "indigo", href: "#" },
+            { name: "Demand", color: "brand", href: "#" },
+            { name: "Dynamic Unit", color: "slate", href: "#" },
+            { name: "Mobile", color: "brand", href: "#" },
         ],
     },
     {
         id: "article-6",
-        title: "How the Dynamic Unit creates a native ad experience",
-        summary: "The Dynamic Unit adapts to your app's look and UX while accepting programmatic demand in multiple formats.",
+        title: "The Nimbus Dynamic Unit: A Native Ad Experience Without Sacrificing Demand",
+        summary: "Infinitely customizable to your app’s look and UX, the Dynamic Unit accepts programmatic demand in multiple formats — a native feel without trading away fill.",
         href: "#",
-        category: { name: "Design", href: "#" },
+        category: { name: "Product", href: "#" },
         thumbnailUrl: "news/thumbnails/dynamic-unit.jpg",
-        publishedAt: "14 Jan 2026",
-        readingTime: "8 min read",
-        author: { name: "Maya Patel", href: "#", avatarUrl: "https://www.untitledui.com/images/avatars/natali-craig?fm=webp&q=80" },
+        publishedAt: "July 2026",
+        readingTime: "6 min read",
         tags: [
-            { name: "Design", color: "brand", href: "#" },
-            { name: "Research", color: "indigo", href: "#" },
+            { name: "Native", color: "brand", href: "#" },
+            { name: "Demand", color: "indigo", href: "#" },
+            { name: "Dynamic Unit", color: "brand", href: "#" },
+        ],
+    },
+    {
+        id: "article-3",
+        title: "Introducing Nimbus+",
+        summary: "Nimbus+ bundles premium demand into one consolidated setup — one contract, one billing process, and more competition for your inventory.",
+        href: "#",
+        category: { name: "Announcement", href: "#" },
+        thumbnailUrl: "news/thumbnails/nimbus-plus.jpg",
+        publishedAt: "January 2024",
+        readingTime: "5 min read",
+        tags: [
+            { name: "Nimbus+", color: "success", href: "#" },
+            { name: "Demand", color: "pink", href: "#" },
         ],
     },
     {
         id: "article-7",
-        title: "Our top 10 tactics for higher eCPMs",
-        summary: "Ten practical tactics our ad ops team uses to lift eCPMs across geos, formats, and sizes.",
+        title: "Nimbus Case Study: Weatherbug",
+        summary: "Weatherbug attributes a 17% eCPM lift to adding Nimbus — on top of two existing headers, with less latency and less SDK overhead for a three-person team.",
         href: "#",
-        category: { name: "Product", href: "#" },
+        category: { name: "Case Studies", href: "#" },
         thumbnailUrl: "news/thumbnails/weatherbug.jpg",
-        publishedAt: "13 Jan 2026",
-        readingTime: "8 min read",
-        author: { name: "Chris Tanaka", href: "#", avatarUrl: "https://www.untitledui.com/images/avatars/drew-cano?fm=webp&q=80" },
+        publishedAt: "October 2022",
+        readingTime: "5 min read",
         tags: [
-            { name: "Software development", color: "success", href: "#" },
-            { name: "Tools", color: "pink", href: "#" },
-            { name: "SaaS", color: "pink", href: "#" },
+            { name: "Case Studies", color: "success", href: "#" },
         ],
     },
     {
-        id: "article-8",
-        title: "Podcast: Building a healthier programmatic auction",
-        summary: "Building a healthier programmatic auction does not need to be complicated. Here is where to start.",
+        id: "article-2",
+        title: "Unified Auctions Explained",
+        summary: "What a unified auction is, how simultaneous bidding raises competition for every impression, and why on Nimbus the highest bid wins, no matter the source.",
         href: "#",
-        category: { name: "Publisher Success", href: "#" },
-        thumbnailUrl: "news/thumbnails/audiomack.jpg",
-        publishedAt: "12 Jan 2026",
-        readingTime: "8 min read",
-        author: { name: "Andre Okafor", href: "#", avatarUrl: "https://www.untitledui.com/images/avatars/orlando-diggs?fm=webp&q=80" },
+        category: { name: "Product", href: "#" },
+        thumbnailUrl: "news/thumbnails/unified-auction.jpg",
+
+        publishedAt: "October 2019",
+        readingTime: "4 min read",
         tags: [
-            { name: "Podcasts", color: "brand", href: "#" },
-            { name: "Customer success", color: "slate", href: "#" },
+            { name: "Programmatic", color: "sky", href: "#" },
+            { name: "Unified Auction", color: "pink", href: "#" },
+        ],
+    },
+    {
+        id: "article-3.5",
+        title: "Impression Discrepancy Guidelines",
+        summary: "What an impression discrepancy is, how to calculate one, and why gaps above the 10% industry standard deserve a closer look.",
+        href: "#",
+        category: { name: "Product", href: "#" },
+        thumbnailUrl: "news/thumbnails/discrepancy.jpg",
+        publishedAt: "September 2019",
+        readingTime: "3 min read",
+        tags: [
+            { name: "Guides & Best Practices", color: "brand", href: "#" },
+            { name: "Demand", color: "slate", href: "#" },
+            { name: "Reporting & Transparency", color: "brand", href: "#" },
+        ],
+    },
+    {
+        id: "article-4",
+        title: "Impression Discrepancy Guidelines",
+        summary: "What an impression discrepancy is, how to calculate one, and why gaps above the 10% industry standard deserve a closer look.",
+        href: "#",
+        category: { name: "Product", href: "#" },
+        thumbnailUrl: "news/thumbnails/discrepancy.jpg",
+        publishedAt: "September 2019",
+        readingTime: "3 min read",
+        tags: [
+            { name: "Guides & Best Practices", color: "sky", href: "#" },
+            { name: "Demand", color: "indigo", href: "#" },
+            { name: "Reporting & Transparency", color: "orange", href: "#" },
+        ],
+    },
+    {
+        id: "article-5",
+        title: "Render Rate Explained",
+        summary: "What render rate measures, why a won auction that never renders is money left on the table, and how to keep more of your impressions billable.",
+        href: "#",
+        category: { name: "Product", href: "#" },
+        thumbnailUrl: "news/thumbnails/render-rate.jpg",
+        publishedAt: "September 2019",
+        readingTime: "6 min read",
+        tags: [
+            { name: "Benchmarks & Data", color: "brand", href: "#" },
+            { name: "Ad Experience", color: "indigo", href: "#" },
+            { name: "Guides & Best Practices", color: "brand", href: "#" },
         ],
     },
 ];
@@ -201,15 +188,7 @@ const Simple04Vertical = ({ article, imageClassName, className }: { article: Art
             </a>
             <div className="absolute inset-x-0 bottom-0 overflow-hidden bg-linear-to-b from-transparent to-black/40">
                 <div className="relative flex items-start justify-between bg-alpha-white/30 p-4 backdrop-blur-md before:absolute before:inset-x-0 before:top-0 before:h-px before:bg-alpha-white/30 md:p-5">
-                    <div>
-                        <a
-                            href={article.author.href}
-                            className="block rounded-xs text-sm font-semibold text-white outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2"
-                        >
-                            {article.author.name}
-                        </a>
-                        <time className="block text-sm text-white">{article.publishedAt}</time>
-                    </div>
+                    <time className="block text-sm text-white">{article.publishedAt}</time>
                     <a
                         href={article.category.href}
                         className="rounded-xs text-sm font-semibold text-white outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2"

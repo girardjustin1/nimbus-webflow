@@ -1,6 +1,5 @@
 import type { ComponentProps } from "react";
 import { ArrowUpRight } from "@untitledui/icons";
-import { Avatar } from "@/components/base/avatar/avatar";
 import { BadgeGroup } from "@/components/base/badges/badge-groups";
 import { type BadgeColor } from "@/components/base/badges/badges";
 import { Button } from "@/components/base/buttons/button";
@@ -15,11 +14,6 @@ type Article = {
     category: {
         href: string;
         name: string;
-    };
-    author: {
-        href: string;
-        name: string;
-        avatarUrl: string;
     };
     publishedAt: string;
     readingTime: string;
@@ -58,21 +52,7 @@ const Simple02Vertical = ({
                 </div>
             </div>
 
-            <div className="flex gap-2">
-                <a href={article.author.href} tabIndex={-1} className="flex">
-                    <Avatar focusable alt={article.author.name} src={article.author.avatarUrl} size="md" />
-                </a>
-
-                <div>
-                    <a
-                        href={article.author.href}
-                        className="block rounded-xs text-sm font-semibold text-primary outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2"
-                    >
-                        {article.author.name}
-                    </a>
-                    <time className="block text-sm text-tertiary">{article.publishedAt}</time>
-                </div>
-            </div>
+            <time className="block text-sm text-tertiary">{article.publishedAt}</time>
         </div>
     </article>
 );
@@ -80,36 +60,33 @@ const Simple02Vertical = ({
 const articles: Article[] = [
     {
         id: "article-1",
-        title: "Ad quality review best practices",
-        summary: "How to review the ads that actually served in your app and block surgically without sacrificing revenue.",
+        title: "Your Reviews Are Part of Your Revenue: How Nimbus Approaches Ad Quality",
+        summary: "A one-star review can cost more than the ad earned. How Nimbus approaches ad quality: creative validation, surgical blocking, and revenue-aware decisions.",
         href: "#",
-        category: { name: "Design", href: "#" },
+        category: { name: "Product", href: "#" },
         thumbnailUrl: "news/thumbnails/reviews.jpg",
-        publishedAt: "20 Jan 2026",
-        readingTime: "8 min read",
-        author: { name: "Jordan Kim", href: "#", avatarUrl: "https://www.untitledui.com/images/avatars/olivia-rhye?fm=webp&q=80" },
+        publishedAt: "July 2026",
+        readingTime: "5 min read",
         tags: [
-            { name: "Design", color: "brand", href: "#" },
-            { name: "Research", color: "indigo", href: "#" },
-            { name: "Presentation", color: "pink", href: "#" },
+            { name: "Quality", color: "brand", href: "#" },
+            { name: "Publishers", color: "indigo", href: "#" },
+            { name: "Retention", color: "pink", href: "#" },
         ],
         isFeatured: true,
     },
     {
         id: "article-2",
-        title: "Migrating to in-app header bidding 101",
-        summary: "In-app header bidding gave publishers a better auction. Here is how to migrate without losing fill.",
+        title: "Unified Auctions Explained",
+        summary: "What a unified auction is, how simultaneous bidding raises competition for every impression, and why on Nimbus the highest bid wins, no matter the source.",
         href: "#",
-        category: { name: "Design", href: "#" },
+        category: { name: "Product", href: "#" },
         thumbnailUrl: "news/thumbnails/unified-auction.jpg",
 
-        publishedAt: "19 Jan 2026",
-        readingTime: "8 min read",
-        author: { name: "Marcus Bell", href: "#", avatarUrl: "https://www.untitledui.com/images/avatars/phoenix-baker?fm=webp&q=80" },
+        publishedAt: "October 2019",
+        readingTime: "4 min read",
         tags: [
-            { name: "Product", color: "sky", href: "#" },
-            { name: "Tools", color: "pink", href: "#" },
-            { name: "SaaS", color: "pink", href: "#" },
+            { name: "Programmatic", color: "sky", href: "#" },
+            { name: "Unified Auction", color: "pink", href: "#" },
         ],
     },
 ];

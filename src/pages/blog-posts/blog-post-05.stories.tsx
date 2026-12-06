@@ -50,10 +50,10 @@ const enriched00: NimbusArticle = {
         },
         {
             type: "quote",
-            text: "You should never have to trade a native feel for fill. The Dynamic Unit lets a publisher-designed placement compete for the entire auction — not just the sliver of native programmatic demand.",
+            text: "We were publishers before we were an ad platform, so we know what an SDK costs an app in size, user experience and engineering hours. 3.0 is the SDK we always wanted to ship, and we’re proud to put it in publishers’ hands.",
             attribution: "Kristen Smith",
+            avatarSrc: "news/people/kristen-smith.jpg",
             role: "Chief Product Officer, Nimbus",
-            avatarSrc: "https://i.pravatar.cc/150?img=47",
             variant: "teal",
             layout: "centered",
         },

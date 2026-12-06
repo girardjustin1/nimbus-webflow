@@ -110,8 +110,13 @@ const TableRoot = ({ className, size = "md", ...props }: TableRootProps) => {
 
     return (
         <TableContext.Provider value={{ size: context?.size ?? size }}>
-            <div className="overflow-x-auto">
-                <AriaTable className={(state) => cx("w-full overflow-x-hidden", typeof className === "function" ? className(state) : className)} {...props} />
+            {/* On a phone a wide table scrolls sideways. The pseudo-element stays pinned to the right edge and fades the cut-off column,
+                so it is clear there is more to see. It is as wide as the last cell's padding, so it never hides content at the end. */}
+            <div className="flex overflow-x-auto after:pointer-events-none after:sticky after:right-0 after:-ml-8 after:w-8 after:shrink-0 after:bg-linear-to-r after:from-transparent after:to-(--color-bg-primary) after:content-[''] md:after:hidden">
+                <AriaTable
+                    className={(state) => cx("w-full shrink-0 overflow-x-hidden", typeof className === "function" ? className(state) : className)}
+                    {...props}
+                />
             </div>
         </TableContext.Provider>
     );

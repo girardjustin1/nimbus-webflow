@@ -15,7 +15,7 @@ export const CTASimpleCenteredBrand = ({
     heading = "Get started with Nimbus",
     description = "Reach out to your Nimbus Account Manager, or get started at nimbus.co.",
     primaryLabel = "Request a demo",
-    primaryHref = "https://www.adsbynimbus.com",
+    primaryHref = "https://www.nimbus.co",
     secondaryLabel = "Learn more",
     secondaryHref = "#",
 }: CTASimpleCenteredBrandProps = {}) => {

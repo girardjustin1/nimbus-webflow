@@ -2,6 +2,7 @@ import { Check, Copy01 } from "@untitledui/icons";
 import { Button } from "@/components/base/buttons/button";
 import { Facebook, LinkedIn, X } from "@/components/foundations/social-icons";
 import { useClipboard } from "@/hooks/use-clipboard";
+import { Avatar } from "@/components/base/avatar/avatar";
 
 export const ContentSectionRichText01 = () => {
     const { copy, copied } = useClipboard();
@@ -146,7 +147,7 @@ export const ContentSectionRichText01 = () => {
 
                     <div className="-mt-px flex flex-col items-start justify-between gap-y-8 border-t border-secondary pt-6 md:flex-row">
                         <div className="flex items-center gap-3 md:gap-4">
-                            <img src="https://i.pravatar.cc/150?img=15" className="size-12 rounded-full object-cover md:size-14" alt="Nimbus Ad Ops" />
+                            <Avatar alt="Nimbus Ad Ops" size="lg" className="md:size-14" />
                             <div>
                                 <p className="text-md font-semibold text-primary md:text-lg">Nimbus Ad Ops</p>
                                 <p className="text-md text-tertiary">Nimbus</p>
@@ -154,7 +155,7 @@ export const ContentSectionRichText01 = () => {
                         </div>
 
                         <div className="flex gap-3">
-                            <Button color="secondary" onClick={() => copy("https://www.adsbynimbus.com/")} size="md" iconLeading={copied ? Check : Copy01}>
+                            <Button color="secondary" onClick={() => copy("https://www.nimbus.co/")} size="md" iconLeading={copied ? Check : Copy01}>
                                 {copied ? "Copied" : "Copy link"}
                             </Button>
                             <Button color="secondary" size="md" iconLeading={<X className="size-5 text-fg-quaternary" />} />

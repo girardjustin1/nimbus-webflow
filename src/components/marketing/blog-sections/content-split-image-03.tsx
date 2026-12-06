@@ -7,6 +7,7 @@ import { Facebook, LinkedIn, X } from "@/components/foundations/social-icons";
 import { ArticleBody } from "@/pages/blog/article-body";
 import { type NimbusArticle } from "@/content/blog/nimbus-articles";
 import { useClipboard } from "@/hooks/use-clipboard";
+import { Avatar } from "@/components/base/avatar/avatar";
 
 export const ContentSplitImage03 = ({ article }: { article: NimbusArticle }) => {
     const { copied, copy } = useClipboard();
@@ -54,22 +55,19 @@ export const ContentSplitImage03 = ({ article }: { article: NimbusArticle }) => 
                                     {
                                         name: "Marcus Bell",
                                         role: "Product Manager",
-                                        avatarUrl: "https://www.untitledui.com/images/avatars/phoenix-baker?fm=webp&q=80",
                                     },
                                     {
                                         name: "Dana Wolfe",
                                         role: "Product Manager",
-                                        avatarUrl: "https://www.untitledui.com/images/avatars/lori-bryson?fm=webp&q=80",
                                     },
                                     {
                                         name: "Noah Frank",
                                         role: "Frontend Engineer",
-                                        avatarUrl: "https://www.untitledui.com/images/avatars/loki-bright?fm=webp&q=80",
                                     },
                                 ].map((item) => (
                                     <li key={item.name}>
                                         <div className="flex items-center gap-3">
-                                            <img src={item.avatarUrl} alt={item.name} className="size-12 rounded-full object-cover" />
+                                            <Avatar alt={item.name} size="lg" />
                                             <div>
                                                 <p className="text-md font-semibold text-primary">{item.name}</p>
                                                 <p className="text-md text-tertiary">{item.role}</p>
@@ -116,22 +114,19 @@ export const ContentSplitImage03 = ({ article }: { article: NimbusArticle }) => 
                                         {
                                             name: "Marcus Bell",
                                             role: "Product Manager",
-                                            avatarUrl: "https://www.untitledui.com/images/avatars/phoenix-baker?fm=webp&q=80",
                                         },
                                         {
                                             name: "Dana Wolfe",
                                             role: "Product Manager",
-                                            avatarUrl: "https://www.untitledui.com/images/avatars/lori-bryson?fm=webp&q=80",
                                         },
                                         {
                                             name: "Noah Frank",
                                             role: "Frontend Engineer",
-                                            avatarUrl: "https://www.untitledui.com/images/avatars/loki-bright?fm=webp&q=80",
                                         },
                                     ].map((item) => (
                                         <li key={item.name}>
                                             <div className="flex items-center gap-3">
-                                                <img src={item.avatarUrl} alt={item.name} className="size-12 rounded-full object-cover" />
+                                                <Avatar alt={item.name} size="lg" />
                                                 <div>
                                                     <p className="text-md font-semibold text-primary">{item.name}</p>
                                                     <p className="text-md text-tertiary">{item.role}</p>

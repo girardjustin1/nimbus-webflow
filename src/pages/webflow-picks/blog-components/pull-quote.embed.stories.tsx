@@ -7,7 +7,7 @@ interface Args {
     attribution: string;
     role: string;
     variant: Accent;
-    avatarUrl: string;
+    avatarUrl?: string;
 }
 
 const meta: Meta<Args> = {

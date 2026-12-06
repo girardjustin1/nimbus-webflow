@@ -42,7 +42,6 @@ const enriched01: NimbusArticle = {
             text: "A native unit shouldn't have to choose between looking right and filling. The Dynamic Unit takes multi-format programmatic demand and makes every winning creative look like it belongs in your app.",
             attribution: "Marcus Lee",
             role: "Head of Product, Nimbus",
-            avatarSrc: "https://i.pravatar.cc/150?img=12",
             variant: "navy",
             layout: "border",
         },

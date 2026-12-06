@@ -220,7 +220,12 @@
 .blog-table__head { padding: 20px 24px; border-bottom: 1px solid #e9eaeb; }
 .blog-table__title { margin: 0; font-size: 20px; font-weight: 600; color: #181d27; }
 .blog-table__desc { margin: 4px 0 0; font-size: 15px; color: #717680; }
-.blog-table__scroll { overflow-x: auto; }
+.blog-table__scroll { display: flex; overflow-x: auto; }
+.blog-table__scroll > table { flex: none; }
+/* On a phone a wide table scrolls sideways: a fade pinned to the right edge shows there is more to see. */
+@media (max-width: 767px) {
+    .blog-table__scroll::after { content: ""; position: sticky; right: 0; flex: none; width: 32px; margin-left: -32px; background: linear-gradient(to right, rgba(255, 255, 255, 0), #fff); pointer-events: none; }
+}
 .blog-table table { width: 100%; border-collapse: collapse; }
 .blog-table th { text-align: left; padding: 12px 24px; font-size: 13px; font-weight: 600; color: #717680; background: #fcfcfd; border-bottom: 1px solid #e9eaeb; white-space: nowrap; }
 .blog-table td { padding: 16px 24px; font-size: 16px; color: #535862; border-bottom: 1px solid #f0f0f2; white-space: nowrap; }

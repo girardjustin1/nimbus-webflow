@@ -21,7 +21,7 @@ export const ShareArticle = ({
             </div>
 
             <div className="flex shrink-0 gap-3">
-                <Button color="secondary" size="md" onClick={() => copy("https://www.adsbynimbus.com/")} iconLeading={copied ? Check : Copy01}>
+                <Button color="secondary" size="md" onClick={() => copy("https://www.nimbus.co/")} iconLeading={copied ? Check : Copy01}>
                     {copied ? "Copied" : "Copy link"}
                 </Button>
                 <Button color="secondary" size="md" className="text-fg-quaternary" iconLeading={X} />

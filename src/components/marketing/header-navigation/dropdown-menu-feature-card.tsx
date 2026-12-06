@@ -25,8 +25,8 @@ export const DropdownMenuFeatureCard = () => {
                     <FeatureCardVertical
                         href="#"
                         imgSrc="news/thumbnails/nimbus-3-0.jpg"
-                        title="We've just released an update!"
-                        description="Check out the all new dashboard view. Pages now load up to 3x faster."
+                        title="Announcing Nimbus SDK 3.0"
+                        description="Our lightest, fastest, most dependable SDK yet is now available for iOS, Android and Unity."
                         actionsContent={
                             <div className="inline-flex gap-3">
                                 <Button color="link-gray" size="sm">

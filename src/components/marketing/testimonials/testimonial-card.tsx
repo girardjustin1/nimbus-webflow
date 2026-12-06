@@ -13,7 +13,7 @@ export const TestimonialCard = () => {
                     </div>
                     <figcaption className="flex justify-center">
                         <div className="flex flex-col items-center gap-4">
-                            <Avatar border src="https://i.pravatar.cc/150?img=45" alt="Priya Nair" size="lg" />
+                            <Avatar border alt="Priya Nair" size="lg" />
                             <div className="flex flex-col gap-1">
                                 <p className="text-md font-semibold text-primary">Priya Nair</p>
                                 <cite className="text-sm text-tertiary not-italic">VP Revenue, Imgur</cite>

@@ -140,7 +140,7 @@ const WebflowPicksCaseStudies = ({ article = nimbusArticles[0], heroStats }: { a
 
             <SectionDivider />
 
-            <FromTheBlog />
+            <FromTheBlog currentTitle={article.title} />
 
             <NimbusFooter />
         </div>
