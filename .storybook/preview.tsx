@@ -36,7 +36,7 @@ const preview: Preview = {
                         ["Blog Directory", "01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11"],
                     ],
                     "Webflow Kit",
-                    ["Content Style Guide", "Embed Kit", ["Stylesheet", "Charts runtime", "*"]],
+                    ["Content Style Guide", "Image Sizes", "Embed Kit", ["Stylesheet", "Charts runtime", "*"]],
                     "Foundations",
                     ["Color", "Typography", "Icons", "Shape", "Elevation", "Logos", "Imagery"],
                     "Components",

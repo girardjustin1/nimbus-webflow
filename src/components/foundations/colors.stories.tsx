@@ -2,7 +2,6 @@ import type { ReactNode } from "react";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 
 /**
- * Foundations → Colors
  * The Nimbus palette, mirrored from adsbynimbus.com and mapped onto the theme
  * tokens in `src/styles/theme.css` (brand = Nimbus teal).
  */

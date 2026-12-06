@@ -79,7 +79,7 @@ Components start closed.
 | --- | --- |
 | **Start Here** | Overview · How to read this · What’s inside |
 | **Blog Pages** | The three Webflow-ready pages: **Blog Directory**, **Case Studies**, **News**. Then **Article Templates**: ten directory layouts and article layouts 01 to 11. Each article layout has five stories: The Nimbus Dynamic Unit, Ad Quality, Floors, Prebid Is Now Live, and an Enriched version with article components woven through |
-| **Webflow Kit** | **Content Style Guide**: every native Rich Text element styled by the `blog-prose` class. **Embed Kit**: the Stylesheet and Charts runtime (installed once), then 19 embeds in four groups: Callouts & Quotes, Lists & Steps, Media & Meta, Metrics & Charts |
+| **Webflow Kit** | **Content Style Guide**: every native Rich Text element styled by the `blog-prose` class. **Image Sizes**: what to export for a post and how the live site crops it. **Embed Kit**: the Stylesheet and Charts runtime (installed once), then 19 embeds in four groups: Callouts & Quotes, Lists & Steps, Media & Meta, Metrics & Charts |
 | **Foundations** | Color · Typography · Icons · Shape · Elevation · Logos · Imagery |
 | **Components** | **Article Components**: the React version of each article block, in the same four groups as the Embed Kit. **Template Parts**: Navigation, Breadcrumbs and Footer, then the body pieces (buttons, badges, blog cards, category tabs, pagination, content sections, metrics, testimonials, newsletter, FAQ) |
 

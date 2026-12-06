@@ -3,7 +3,6 @@ import { unsplashImages } from "@/content/blog/unsplash-images";
 import { UnsplashImage } from "@/components/foundations/unsplash-image";
 
 /**
- * Foundations → Imagery
  * The locally-hosted Unsplash photo library used across the blog directory and
  * article templates. Files live in /public/unsplash and are committed to the repo,
  * so they render from local/GitHub — the Unsplash API key is only used at fetch time.

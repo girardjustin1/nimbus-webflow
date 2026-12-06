@@ -80,7 +80,6 @@ import type { FC } from "react";
 type IconType = FC<{ className?: string }>;
 
 /**
- * Foundations → Icons
  * A working set from @untitledui/icons for the Nimbus site — grouped by use.
  * Icons inherit color via currentColor (shown here in the brand teal).
  */

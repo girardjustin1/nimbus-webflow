@@ -1,7 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 
 /**
- * Foundations → Typography
  * The Nimbus type system, mirrored from adsbynimbus.com. Proxima Nova throughout.
  * Class names are full literal strings so Tailwind v4's scanner generates them.
  */
