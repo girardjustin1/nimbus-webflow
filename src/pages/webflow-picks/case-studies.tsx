@@ -45,12 +45,12 @@ const HeroStatCard = ({ stat, index = 0, className }: { stat: HeroStat; index?: 
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, ease: "easeOut", delay: 0.2 + index * 0.22 }}
-            className={cx("rounded-2xl border-2 bg-white p-4 shadow-lg md:p-6", className)}
+            className={cx("rounded-lg border-2 bg-white p-2 shadow-lg sm:rounded-2xl sm:p-4 md:p-5", className)}
             style={{ borderColor: accent }}
         >
-            <div className="flex items-center gap-2.5 md:gap-3">
-                <ArrowUpCircle fill={accent} className="size-8 shrink-0 md:size-11" />
-                <span className="text-[32px] leading-none font-black text-[#181d27] tabular-nums md:text-[56px]">
+            <div className="flex items-center gap-1.5 sm:gap-2.5 md:gap-3">
+                <ArrowUpCircle fill={accent} className="size-5 shrink-0 sm:size-8 md:size-9" />
+                <span className="text-[20px] leading-none font-black text-[#181d27] tabular-nums sm:text-[32px] md:text-[44px]">
                     {parts ? (
                         <>
                             {parts[1]}
@@ -62,11 +62,11 @@ const HeroStatCard = ({ stat, index = 0, className }: { stat: HeroStat; index?: 
                     )}
                 </span>
             </div>
-            <hr className="my-2.5 border-0 border-t border-black/10 md:my-3.5" />
-            <p className="text-[13px] font-semibold md:text-[15px]" style={{ color: accent }}>
+            <hr className="my-1.5 border-0 border-t border-black/10 sm:my-2.5 md:my-3.5" />
+            <p className="text-[8px] leading-tight font-semibold uppercase sm:text-[12px] sm:leading-normal md:text-[13px]" style={{ color: accent }}>
                 {stat.label}
             </p>
-            <p className="text-[13px] text-[#535862] md:text-[15px]">{stat.sublabel}</p>
+            <p className="text-[8px] leading-tight text-[#535862] sm:text-[12px] sm:leading-normal md:text-[13px]">{stat.sublabel}</p>
         </motion.div>
     );
 };
@@ -84,15 +84,15 @@ const ContentLargeImage01 = ({ article, heroStats }: { article: NimbusArticle; h
     return (
         <div className="bg-[#f9f7f3]">
             <div className="mx-auto max-w-container px-4 py-16 md:px-8 md:py-24">
-                <div className="mx-auto flex w-full max-w-5xl flex-col items-center">
-                    <div className="mx-auto flex w-full max-w-3xl flex-col items-center text-center">
+                <div className="mx-auto flex w-full max-w-180 flex-col items-start">
+                    <div className="flex w-full flex-col items-start">
                         <span className="text-sm font-semibold text-brand-secondary md:text-md">{article.category.name}</span>
                         <h1 className="mt-3 text-display-md font-extrabold text-primary md:text-display-lg">{article.title}</h1>
                         <p className="mt-4 text-md text-tertiary md:mt-5">
                             {toMonthYear(article.publishedAt)} · {article.readingTime}
                         </p>
                     </div>
-                    <div className="mt-8 flex gap-2">
+                    <div className="mt-6 flex flex-wrap gap-2">
                         {article.tags.map((tag) => (
                             <Badge key={tag.name} type="color" color={tag.color} size="md">
                                 {tag.name}
@@ -100,20 +100,21 @@ const ContentLargeImage01 = ({ article, heroStats }: { article: NimbusArticle; h
                         ))}
                     </div>
                 </div>
-                <div className="relative mt-12 md:mt-16">
-                    <img src={article.heroImage} alt={article.heroImageAlt} className="h-80 w-full rounded-2xl object-cover md:h-160" />
+                {/* The hero is the 1400 × 792 master shown whole, at the width of the text column. */}
+                <div className="relative mx-auto mt-8 max-w-180">
+                    <img src={article.heroImage} alt={article.heroImageAlt} className="aspect-[1400/792] w-full rounded-2xl object-cover" />
                     {heroStats && heroStats.length > 0 && (
                         <>
                             <HeroStatCard
                                 stat={heroStats[0]}
                                 index={0}
-                                className="absolute top-3 right-3 w-[150px] sm:top-6 sm:right-6 sm:w-[230px] md:top-8 md:right-8 md:w-[300px]"
+                                className="absolute top-5 right-2.5 w-[118px] sm:top-6 sm:right-6 sm:w-[200px] md:top-12 md:w-[225px]"
                             />
                             {heroStats[1] && (
                                 <HeroStatCard
                                     stat={heroStats[1]}
                                     index={1}
-                                    className="absolute bottom-3 left-3 w-[150px] sm:bottom-6 sm:left-6 sm:w-[230px] md:bottom-8 md:left-8 md:w-[300px]"
+                                    className="absolute bottom-3 left-2.5 w-[118px] sm:bottom-6 sm:left-6 sm:w-[200px] md:bottom-18 md:w-[225px]"
                                 />
                             )}
                         </>

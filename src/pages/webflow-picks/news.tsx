@@ -20,7 +20,7 @@ export const WebflowPicksNews = ({ article }: { article: NimbusArticle }) => (
     <div className="min-h-screen bg-[#f9f7f3]">
         <NimbusHeader />
 
-        <article className="mx-auto max-w-3xl px-4 py-16 md:px-8 md:py-24">
+        <article className="mx-auto max-w-196 px-4 py-16 md:px-8 md:py-24">
             <div className="flex flex-col gap-4">
                 <span className="text-[13px] font-semibold tracking-[0.11em] text-[#08c6c7] uppercase">News</span>
                 <h1 className="text-[36px] leading-[1.08] font-black text-[#181d27] md:text-[48px]">{article.title}</h1>
@@ -37,7 +37,7 @@ export const WebflowPicksNews = ({ article }: { article: NimbusArticle }) => (
                 </div>
             </div>
 
-            <img src={article.heroImage} alt={article.heroImageAlt} className="my-10 aspect-[16/9] w-full rounded-2xl object-cover" />
+            <img src={article.heroImage} alt={article.heroImageAlt} className="my-10 aspect-[1400/792] w-full rounded-2xl object-cover" />
 
             <div className="flex flex-col">
                 <ArticleBody blocks={article.body} className="max-w-none" />

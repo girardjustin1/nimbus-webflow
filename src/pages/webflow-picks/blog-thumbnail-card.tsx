@@ -26,6 +26,10 @@ export type WebflowArticle = {
  * reading-time badge, the title (with an arrow), a two-line summary, and a
  * month/year stamp — no byline author. Shared by the Blog Directory grid and the
  * Case Studies "From the blog" grid so both use one card style.
+ *
+ * The thumbnail is always 200px tall and as wide as its column (the live blog's
+ * slot), so a 1400 × 792 thumbnail is cropped top and bottom. See Webflow Kit →
+ * Image Sizes for the safe zone.
  */
 export const BlogThumbnailCard = ({
     article,
@@ -41,7 +45,7 @@ export const BlogThumbnailCard = ({
             <img
                 src={article.thumbnailUrl}
                 alt={article.title}
-                className={cx("aspect-[1.5] w-full object-cover transition duration-100 ease-linear hover:scale-105", imageClassName)}
+                className={cx("h-50 w-full object-cover transition duration-100 ease-linear hover:scale-105", imageClassName)}
             />
         </a>
 
