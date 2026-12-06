@@ -13,134 +13,113 @@ export const ContentSectionRichText01 = () => {
                 <div className="mx-auto max-w-prose md:max-w-180">
                     <div className="mx-auto prose md:prose-lg">
                         <p className="lead">
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec ullamcorper mattis lorem non. Ultrices praesent amet ipsum justo
-                            massa. Eu dolor aliquet risus gravida nunc at feugiat consequat purus. Non massa enim vitae duis mattis. Vel in ultricies vel
-                            fringilla.
+                            In-app bidding gave publishers a better auction. It also handed pricing leverage to the buy side in ways that are easy to miss.
                         </p>
                         <hr />
-                        <h2>Introduction</h2>
                         <p>
-                            Mi tincidunt elit, id quisque ligula ac diam, amet. Vel etiam suspendisse morbi eleifend faucibus eget vestibulum felis. Dictum quis
-                            montes, sit sit. Tellus aliquam enim urna, etiam. Mauris{" "}
-                            <a href="#" className="rounded-xs outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2">
-                                posuere
-                            </a>{" "}
-                            vulputate arcu amet, vitae nisi, tellus tincidunt. At feugiat sapien varius id.
+                            DSPs are optimized to spend as little as possible for the same outcome. That is not bad behavior — it is literally their job. Bidding
+                            algorithms learn the minimum price your inventory will accept, and without resistance, they will find it. The result is a market that
+                            drifts steadily toward the lowest tolerable price, one fractional bid adjustment at a time.
                         </p>
                         <p>
-                            Eget quis mi enim, leo lacinia pharetra, semper. Eget in volutpat mollis at volutpat lectus velit, sed auctor. Porttitor fames arcu
-                            quis fusce augue enim. Quis at habitant diam at. Suscipit tristique risus, at donec. In turpis vel et quam imperdiet. Ipsum molestie
-                            aliquet sodales id est ac volutpat.
+                            Floors are how publishers push back. Used well, they are one of the few levers in programmatic that the publisher controls
+                            completely.
+                        </p>
+
+                        <h2>What a floor actually does</h2>
+                        <p>
+                            A floor is a minimum price for your inventory: bids below it don’t win, no matter what. That sounds simple, but its real function is
+                            behavioral. A floor tells bidding algorithms that the discount-hunting stops here, which restores competitive pressure that bid
+                            shading quietly removes. Floors keep DSPs honest.
+                        </p>
+                        <p>
+                            The objection is always the same: won’t floors cost me fill? Sometimes, yes — that is the tradeoff being managed. A floor set too
+                            high costs impressions. A floor set too low (or not set at all) costs price. The job is finding the level where the pricing gain
+                            outweighs the fill loss, and that level is discovered, not declared.
                         </p>
 
                         <figure>
                             <img
                                 className="h-60 w-full object-cover md:h-120"
-                                src="news/thumbnails/unified-auction.jpg"
-                                alt="Bids of different prices rising from an auction board"
+                                src="news/heroes/floors.jpg"
+                                alt="Arrows for winning bids rising above a price floor line"
                             />
                             <figcaption>
-                                <span>Bids at different prices competing in one unified auction.</span>
+                                <span>Winning bids clearing a price floor.</span>
                             </figcaption>
                         </figure>
 
+                        <h2>Granularity is what makes floors work</h2>
                         <p>
-                            Ipsum sit mattis nulla quam nulla. Gravida id gravida ac enim mauris id. Non pellentesque congue eget consectetur turpis. Sapien,
-                            dictum molestie sem tempor. Diam elit, orci, tincidunt aenean tempus. Quis velit eget ut tortor tellus. Sed vel, congue felis elit
-                            erat nam nibh orci.
+                            A single global floor is a blunt instrument, because inventory value isn’t uniform. The same placement commands different prices by
+                            geography, by ad format, by size — and treating it all identically means underpricing your best impressions to protect your weakest
+                            ones.
+                        </p>
+                        <p>
+                            Nimbus flooring is built for that granularity. Publishers can set and adjust floors across the dimensions where value actually
+                            varies, including geo, ad type, and size, and refine them as reporting reveals what each slice of inventory commands. Identified and
+                            anonymous traffic behave differently in the auction as well, and your flooring strategy can account for that difference.
                         </p>
 
                         <figure>
                             <blockquote>
-                                <p>
-                                    In a world older and more complete than ours they move finished and complete, gifted with extensions of the senses we have
-                                    lost or never attained, living by voices we shall never hear.
-                                </p>
+                                <p>Floors finally feel like a lever we control — pricing power we didn’t have before.</p>
                             </blockquote>
                             <figcaption className="not-prose mt-6 text-md md:mt-8">
-                                — Olivia Rhye, <cite className="not-italic">Product Designer</cite>
+                                — Chris Tanaka, <cite className="not-italic">Yield Lead, streaming app</cite>
                             </figcaption>
                         </figure>
 
+                        <h2>Dynamic floors: pricing that keeps up</h2>
                         <p>
-                            Dolor enim eu tortor urna sed duis nulla. Aliquam vestibulum, nulla odio nisl vitae. In aliquet pellentesque aenean hac vestibulum
-                            turpis mi bibendum diam. Tempor integer aliquam in vitae malesuada fringilla.
+                            Markets move. Demand surges around seasonal spend, softens in slow weeks, and shifts as buyers come and go. A static floor that was
+                            right in March can be wrong in June in either direction.
+                        </p>
+                        <p>
+                            Dynamic floors adjust to those conditions, keeping pricing competitive without someone manually re-deriving the right number every
+                            week. For publishers without a dedicated yield team, this is the difference between flooring as a strategy and flooring as a one-time
+                            setup task that quietly goes stale.
                         </p>
 
-                        <p>
-                            Elit nisi in eleifend sed nisi. Pulvinar at orci, proin imperdiet commodo consectetur convallis risus. Sed condimentum enim
-                            dignissim adipiscing faucibus consequat, urna. Viverra purus et erat auctor aliquam. Risus, volutpat vulputate posuere purus sit
-                            congue convallis aliquet. Arcu id augue ut feugiat donec porttitor neque. Mauris, neque ultricies eu vestibulum, bibendum quam lorem
-                            id. Dolor lacus, eget nunc lectus in tellus, pharetra, porttitor.
-                        </p>
-                        <p>
-                            Ipsum sit mattis nulla quam nulla. Gravida id gravida ac enim mauris id. Non pellentesque congue eget consectetur turpis. Sapien,
-                            dictum molestie sem tempor. Diam elit, orci, tincidunt aenean tempus. Quis velit eget ut tortor tellus. Sed vel, congue felis elit
-                            erat nam nibh orci.
-                        </p>
-
-                        <h3>Software and tools</h3>
-
-                        <p>
-                            Mi tincidunt elit, id quisque ligula ac diam, amet. Vel etiam suspendisse morbi eleifend faucibus eget vestibulum felis. Dictum quis
-                            montes, sit sit. Tellus aliquam enim urna, etiam. Mauris posuere vulputate arcu amet, vitae nisi, tellus tincidunt. At feugiat
-                            sapien varius id.
-                        </p>
-                        <p>
-                            Eget quis mi enim, leo lacinia pharetra, semper. Eget in volutpat mollis at volutpat lectus velit, sed auctor. Porttitor fames arcu
-                            quis fusce augue enim. Quis at habitant diam at. Suscipit tristique risus, at donec. In turpis vel et quam imperdiet. Ipsum molestie
-                            aliquet sodales id est ac volutpat.
-                        </p>
-
-                        <h3>Other resources</h3>
-
-                        <p>
-                            Sagittis et eu at elementum, quis in. Proin praesent volutpat egestas sociis sit lorem nunc nunc sit. Eget diam curabitur mi ac.
-                            Auctor rutrum lacus malesuada massa ornare et. Vulputate consectetur ac ultrices at diam dui eget fringilla tincidunt. Arcu sit
-                            dignissim massa erat cursus vulputate gravida id. Sed quis auctor vulputate hac elementum gravida cursus dis.
-                        </p>
-                        <ol>
-                            <li>Lectus id duis vitae porttitor enim gravida morbi.</li>
-                            <li>Eu turpis posuere semper feugiat volutpat elit, ultrices suspendisse. Auctor vel in vitae placerat.</li>
-                            <li>Suspendisse maecenas ac donec scelerisque diam sed est duis purus.</li>
-                        </ol>
-                        <figure>
-                            <img
-                                className="h-110 w-full object-cover md:h-210"
-                                src="news/thumbnails/dynamic-unit.jpg"
-                                alt="The Nimbus Dynamic Unit shown in three app layouts"
-                            />
-                            <figcaption>
-                                <span>The Nimbus Dynamic Unit in three app layouts.</span>
-                            </figcaption>
-                        </figure>
-
-                        <p>
-                            Lectus leo massa amet posuere. Malesuada mattis non convallis quisque. Libero sit et imperdiet bibendum quisque dictum vestibulum in
-                            non. Pretium ultricies tempor non est diam. Enim ut enim amet amet integer cursus. Sit ac commodo pretium sed etiam turpis
-                            suspendisse at.
-                        </p>
-
-                        <p>
-                            Tristique odio senectus nam posuere ornare leo metus, ultricies. Blandit duis ultricies vulputate morbi feugiat cras placerat elit.
-                            Aliquam tellus lorem sed ac. Montes, sed mattis pellentesque suscipit accumsan. Cursus viverra aenean magna risus elementum faucibus
-                            molestie pellentesque. Arcu ultricies sed mauris vestibulum.
-                        </p>
+                        <h2>A practical way to start</h2>
+                        <h3>Advice from our ad ops team for publishers who haven’t revisited floors recently:</h3>
+                        <ul>
+                            <li>
+                                Baseline first. Pull eCPM and fill by geo and format before changing anything. You can’t measure the effect of a floor without
+                                knowing where you started.
+                            </li>
+                            <li>
+                                Start where value is concentrated. Floor your highest-value slices first — premium geos, video, large formats. That is where bid
+                                shading costs you the most.
+                            </li>
+                            <li>
+                                Move in steps, not leaps. Set a floor, let it run long enough to see fill and eCPM move against each other, then adjust. Floors
+                                are a dial, not a switch.
+                            </li>
+                            <li>
+                                Watch the auction respond. The goal isn’t a higher floor — it’s a healthier clearing price. If eCPM rises and fill holds, keep
+                                going. If fill drops faster than price rises, step back.
+                            </li>
+                            <li>Revisit quarterly at minimum. Demand conditions change. Your floors should too.</li>
+                        </ul>
 
                         <div className="not-prose my-10 rounded-2xl bg-secondary px-5 py-6 text-lg text-tertiary md:my-12 md:p-8 [&>p+p]:mt-4.5">
-                            <h2 className="mb-4 text-display-xs font-semibold text-primary">Conclusion</h2>
+                            <h2 className="mb-4 text-display-xs font-semibold text-primary">Pricing control is the point</h2>
                             <p>
-                                Morbi sed imperdiet in ipsum, adipiscing elit dui lectus. Tellus id scelerisque est ultricies ultricies. Duis est sit sed leo
-                                nisl, blandit elit sagittis. Quisque tristique consequat quam sed. Nisl at scelerisque amet nulla purus habitasse.
+                                The shift to bidding asked publishers to trust the market. Trust is fine — leverage is better. Flooring strategy, alongside
+                                traffic shaping and transparent reporting, is part of how publishers regain mastery over an auction environment that was
+                                supposed to serve them in the first place.
                             </p>
+                            <p>Let the market determine price — but set the terms it has to beat.</p>
                             <p>
-                                Nunc sed faucibus bibendum feugiat sed interdum. Ipsum egestas condimentum mi massa. In tincidunt pharetra consectetur sed duis
-                                facilisis metus. Etiam egestas in nec sed et. Quis lobortis at sit dictum eget nibh tortor commodo cursus.
-                            </p>
-                            <p>
-                                Odio felis sagittis, morbi feugiat tortor vitae feugiat fusce aliquet. Nam elementum urna nisi aliquet erat dolor enim. Ornare
-                                id morbi eget ipsum. Aliquam senectus neque ut id eget consectetur dictum. Donec posuere pharetra odio consequat scelerisque et,
-                                nunc tortor.
+                                Your Nimbus Account Manager can walk through your current floor setup and where there’s room to work. Or get started at{" "}
+                                <a
+                                    href="https://www.nimbus.co/"
+                                    className="rounded-xs underline underline-offset-3 outline-focus-ring focus-visible:outline-2 focus-visible:outline-offset-2"
+                                >
+                                    nimbus.co
+                                </a>
+                                .
                             </p>
                         </div>
                     </div>
@@ -155,7 +134,7 @@ export const ContentSectionRichText01 = () => {
                         </div>
 
                         <div className="flex gap-3">
-                            <Button color="secondary" onClick={() => copy("https://www.nimbus.co/")} size="md" iconLeading={copied ? Check : Copy01}>
+                            <Button color="secondary" onClick={() => copy("https://www.nimbus.co/news/floors-pricing-power")} size="md" iconLeading={copied ? Check : Copy01}>
                                 {copied ? "Copied" : "Copy link"}
                             </Button>
                             <Button color="secondary" size="md" iconLeading={<X className="size-5 text-fg-quaternary" />} />

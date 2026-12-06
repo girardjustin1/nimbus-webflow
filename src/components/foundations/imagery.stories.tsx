@@ -1,10 +1,13 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { type NewsImage, type NewsImageGroup, newsImages } from "@/content/blog/news-images";
+import { samplePeople } from "@/content/blog/sample-people";
 
 /**
  * The imagery published on nimbus.co/news: the card thumbnails, the article
  * heroes (the same art with a label and, for case studies, metric cards) and the
- * figures used inside articles. Files live in /public/news.
+ * figures used inside articles. Files live in /public/news. The last group is
+ * separate: fictional sample people with generated portraits, in
+ * /public/sample-people.
  */
 const meta = {
     title: "Foundations/Imagery",
@@ -60,6 +63,26 @@ export const AllImagery: Story = {
                     </section>
                 );
             })}
+            <section>
+                <div className="mb-6 flex flex-wrap items-baseline gap-3">
+                    <h2 className="text-display-xs font-extrabold text-[#181d27]">Sample people</h2>
+                    <span className="rounded-full bg-[#cef4f4] px-2.5 py-0.5 text-xs font-semibold text-[#0a9a9b]">{samplePeople.length}</span>
+                    <span className="text-sm text-tertiary">
+                        Fictional people for sample quotes. The portraits are generated. Never give them a real company or a Nimbus title.
+                    </span>
+                </div>
+                <div className="grid grid-cols-2 gap-6 sm:grid-cols-4 lg:grid-cols-8">
+                    {samplePeople.map((person) => (
+                        <figure key={person.file} className="m-0 flex flex-col gap-2">
+                            <img src={person.file} alt={`${person.name}, a fictional sample person`} width={256} height={256} loading="lazy" className="h-auto w-full rounded-2xl" />
+                            <figcaption className="flex flex-col text-xs">
+                                <span className="font-semibold text-secondary">{person.name}</span>
+                                <span className="text-quaternary">{person.role}</span>
+                            </figcaption>
+                        </figure>
+                    ))}
+                </div>
+            </section>
         </div>
     ),
 };

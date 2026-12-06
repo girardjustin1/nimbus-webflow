@@ -62,8 +62,9 @@ const enriched08: NimbusArticle = {
         {
             type: "quote",
             text: "We stopped choosing between a native look and real demand. We theme the ad to our feed and still pull static and video CPMs on every impression.",
-            attribution: "Priya Nadar",
-            role: "Director of Monetization, social app",
+            attribution: "Priya Nair",
+            avatarSrc: "sample-people/priya-nair.jpg",
+            role: "Head of Monetization, news app",
             variant: "pink",
             layout: "centered",
         },
@@ -127,8 +128,9 @@ const enriched08: NimbusArticle = {
         {
             type: "quote",
             text: "Our swipe experience is the product, so the ad had to live inside it, not on top of it. We kept that flow and widened the auction at the same time.",
-            attribution: "Jordan Wells",
-            role: "VP Product, swipe-based content app",
+            attribution: "Devon Ellis",
+            avatarSrc: "sample-people/devon-ellis.jpg",
+            role: "VP Product, trivia app",
             variant: "pink",
             layout: "centered",
         },

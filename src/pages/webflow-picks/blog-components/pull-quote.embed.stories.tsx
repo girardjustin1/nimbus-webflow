@@ -37,9 +37,9 @@ type Story = StoryObj<Args>;
 /** Leave the avatar URL empty to use an initials avatar with a colored ring. */
 export const Embed: Story = {
     args: {
-        quote: "Migrating to Nimbus full-stack mediation unified our auction and lifted eCPM — without adding operational overhead.",
+        quote: "We quickly unlocked incremental demand without needing deep partner integrations, and the reporting pipelines were easy to set up.",
         attribution: "Carolina Wagner",
-        role: "Monetization Lead",
+        role: "Tumblr",
         variant: "pink",
         avatarUrl: "https://cdn.prod.website-files.com/6900d7d25b1ef1963248262d/6a5e451d829f66c5b3ec284b_c-Wagner.png",
     },

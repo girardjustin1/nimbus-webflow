@@ -3,11 +3,12 @@ import { Collection, Tab, TabList, TabPanel, Tabs } from "react-aria-components"
 import { Avatar } from "@/components/base/avatar/avatar";
 import { Button } from "@/components/base/buttons/button";
 
-const reviews = [
+/** Real quotes from the live blog, word for word. Photos only where the live site shows one. */
+const reviews: Array<{ id: string; company: string; quote: string; author: { name: string; avatarUrl?: string; role: string } }> = [
     {
         id: "review-01",
         company: "Nimbus",
-        quote: "Most stacks add demand by adding architecture — another SDK, another wrapper, another auction off to the side. That's backwards. Every bid competes on the same terms.",
+        quote: "Most stacks add demand by adding architecture — another SDK, another wrapper, another auction running quietly off to the side. That’s backwards. The job is to let more demand compete without making the system heavier or less fair.",
         author: {
             name: "Kristen Smith",
             avatarUrl: "news/people/kristen-smith.jpg",
@@ -16,38 +17,40 @@ const reviews = [
     },
     {
         id: "review-02",
-        company: "Timehop",
-        quote: "The Dynamic Unit lets us run Snapchat-style full-screen ads that feel native to our swipe experience — without giving up programmatic demand.",
+        company: "Audiomack",
+        quote: "The Nimbus team works like an extension of ours. When we want to test a placement, adjust a floor, or dig into a demand question, we get an answer the same day — that’s not something we’ve had from other vendors.",
         author: {
-            name: "Dana Whitfield",
-            role: "Head of Monetization",
+            name: "Matt Cunha",
+            role: "VP of Revenue",
         },
     },
     {
         id: "review-03",
         company: "Tumblr",
-        quote: "Our native ad scrolls right along with in-app content and still fills like static or video. That balance used to be impossible.",
+        quote: "Moving to full-stack mediation helped us better align our monetization infrastructure with the scale and complexity of Tumblr’s mobile experience — and the results have been significant.",
         author: {
-            name: "Marcus Bell",
-            role: "Ad Operations Lead",
+            name: "Julia Wilson",
+            avatarUrl: "news/people/julia-wilson.jpg",
+            role: "",
         },
     },
     {
         id: "review-04",
-        company: "Imgur",
-        quote: "Ad quality tooling is part of the platform, not an afterthought. Blocking is surgical, so we protect our rating without sacrificing revenue.",
+        company: "Weatherbug",
+        quote: "We can attribute a 17% boost in eCPMs to adding Nimbus to our stack. We already had two headers in place, which makes the 17% bump that much more impressive.",
         author: {
-            name: "Priya Nair",
-            role: "VP Revenue",
+            name: "Ed Arrandale",
+            role: "VP of Revenue and Operations",
         },
     },
     {
         id: "review-05",
-        company: "Nimbus",
-        quote: "Floors gave our publishers real pricing power. Granular, dynamic flooring keeps DSPs honest and sets the terms the market has to beat.",
+        company: "Tumblr",
+        quote: "We quickly unlocked incremental demand without needing deep partner integrations, and the reporting pipelines were easy to set up.",
         author: {
-            name: "Nimbus Ad Ops",
-            role: "Yield",
+            name: "Carolina Wagner",
+            avatarUrl: "news/people/carolina-wagner.jpg",
+            role: "",
         },
     },
 ];
@@ -84,7 +87,7 @@ export const TestimonialSimpleCentered03 = () => {
                                             <div className="flex flex-col gap-1">
                                                 <p className="text-lg font-semibold text-primary">{review.author.name}</p>
                                                 <cite className="text-md text-tertiary not-italic">
-                                                    {review.author.role}, {review.company}
+                                                    {[review.author.role, review.company].filter(Boolean).join(", ")}
                                                 </cite>
                                             </div>
                                         </div>
