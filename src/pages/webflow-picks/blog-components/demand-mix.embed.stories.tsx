@@ -30,7 +30,7 @@ interface Args {
 }
 
 const meta: Meta<Args> = {
-    title: "Rich Text Editor/Embed Kit/Metrics & Charts/Pie Chart",
+    title: "Webflow Kit/Embed Kit/Metrics & Charts/Pie Chart",
     parameters: { layout: "fullscreen" },
     decorators: [
         (Story) => (
@@ -69,7 +69,7 @@ const meta: Meta<Args> = {
 export default meta;
 type Story = StoryObj<Args>;
 
-/** Each slice's color is a picker (custom or brand). Requires the Chart.js runtime (Embed Kit → *Charts runtime*). */
+/** Each slice's color is a picker (custom or brand). Requires the Chart.js runtime (Embed Kit → Charts runtime). */
 export const Embed: Story = {
     args: {
         title: "Demand mix",

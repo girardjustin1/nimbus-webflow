@@ -8,7 +8,7 @@ import { NimbusBlogPost } from "./nimbus-blog-post";
  * (NimbusBlogPost), rendered with each of the four real Nimbus articles.
  */
 const meta = {
-    title: "Blog Article Templates/11",
+    title: "Blog Pages/Article Templates/11",
     component: NimbusBlogPost,
     parameters: { layout: "fullscreen" },
 } satisfies Meta<typeof NimbusBlogPost>;

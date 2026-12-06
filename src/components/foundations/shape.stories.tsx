@@ -1,11 +1,10 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 
 /**
- * Styles → Shape
  * The corner-radius scale from the theme (--radius-*).
  */
 const meta = {
-    title: "Styles/Shape",
+    title: "Foundations/Shape",
     parameters: { layout: "fullscreen" },
     tags: ["autodocs"],
 } satisfies Meta;

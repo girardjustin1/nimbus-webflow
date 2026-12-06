@@ -9,7 +9,7 @@ import WebflowPicksBlogDirectory from "./blog-directory";
  * (Case Study, News, Announcement, Product).
  */
 const meta = {
-    title: "Webflow Guide/Blog Directory",
+    title: "Blog Pages/Blog Directory",
     component: WebflowPicksBlogDirectory,
     parameters: { layout: "fullscreen" },
 } satisfies Meta<typeof WebflowPicksBlogDirectory>;

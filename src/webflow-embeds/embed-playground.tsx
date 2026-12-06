@@ -67,7 +67,7 @@ export const EmbedPlayground = ({ html, guide, renderPreview }: { html: string; 
                 </pre>
                 <p className="text-xs text-tertiary">
                     Requires the blog-embeds stylesheet to be loaded on the Webflow site once. See{" "}
-                    <span className="font-semibold text-secondary">Embed Kit → *Stylesheet*</span>.
+                    <span className="font-semibold text-secondary">Embed Kit → Stylesheet</span>.
                 </p>
             </div>
         </div>
@@ -87,7 +87,7 @@ export const EmbedStylesheet = () => {
                 <h1 className="text-display-xs font-extrabold text-primary">Blog embeds stylesheet</h1>
                 <p className="max-w-2xl text-md text-tertiary">
                     Upload this once to Webflow — <span className="font-semibold text-secondary">Site Settings → Custom Code → Head Code</span>, wrapped in{" "}
-                    <code className="rounded bg-secondary px-1 py-0.5 text-sm">&lt;style&gt;…&lt;/style&gt;</code>. Every component embed you copy from the Blog Components stories
+                    <code className="rounded bg-secondary px-1 py-0.5 text-sm">&lt;style&gt;…&lt;/style&gt;</code>. Every component embed you copy from the Embed Kit
                     references the namespaced <code className="rounded bg-secondary px-1 py-0.5 text-sm">.blog-*</code> classes defined here, so the markup you paste stays tiny
                     and every blog article updates from this one file.
                 </p>
@@ -159,7 +159,7 @@ export const EmbedChartsRuntime = () => {
                     Paste this once into Webflow — <span className="font-semibold text-secondary">Site Settings → Custom Code → Footer Code</span>. It loads Chart.js (~60KB) and a
                     small runtime that renders every chart embed. Each chart you copy is just a{" "}
                     <code className="rounded bg-secondary px-1 py-0.5 text-sm">&lt;div class="blog-chart" …&gt;</code> — no per-chart script. Only needed if you use the chart
-                    components; also load <span className="font-semibold text-secondary">*Stylesheet*</span> for the card styling.
+                    components; also load <span className="font-semibold text-secondary">Stylesheet</span> for the card styling.
                 </p>
             </div>
 

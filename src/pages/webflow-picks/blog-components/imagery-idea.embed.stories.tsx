@@ -11,7 +11,7 @@ interface Args {
 }
 
 const meta: Meta<Args> = {
-    title: "Rich Text Editor/Embed Kit/Media & Meta/Imagery Idea",
+    title: "Webflow Kit/Embed Kit/Media & Meta/Imagery Idea",
     parameters: { layout: "fullscreen" },
     decorators: [
         (Story) => (

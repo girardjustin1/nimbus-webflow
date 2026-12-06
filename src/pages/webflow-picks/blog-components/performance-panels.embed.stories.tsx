@@ -44,7 +44,7 @@ interface Args {
 }
 
 const meta: Meta<Args> = {
-    title: "Rich Text Editor/Embed Kit/Metrics & Charts/Performance Panels",
+    title: "Webflow Kit/Embed Kit/Metrics & Charts/Performance Panels",
     parameters: { layout: "fullscreen" },
     decorators: [
         (Story) => (

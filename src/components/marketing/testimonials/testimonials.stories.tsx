@@ -8,7 +8,7 @@ import { TestimonialSimpleLeftAligned } from "@/components/marketing/testimonial
  * Nimbus testimonial sections, themed with the Nimbus design system.
  */
 const meta = {
-    title: "Templates Components/Body/Testimonials",
+    title: "Components/Template Parts/Body/Testimonials",
     parameters: { layout: "fullscreen" },
 } satisfies Meta;
 

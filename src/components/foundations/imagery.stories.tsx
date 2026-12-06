@@ -3,7 +3,6 @@ import { unsplashImages } from "@/content/blog/unsplash-images";
 import { UnsplashImage } from "@/components/foundations/unsplash-image";
 
 /**
- * Styles → Imagery
  * The locally-hosted Unsplash photo library used across the blog directory and
  * article templates. Files live in /public/unsplash and are committed to the repo,
  * so they render from local/GitHub — the Unsplash API key is only used at fetch time.
@@ -11,7 +10,7 @@ import { UnsplashImage } from "@/components/foundations/unsplash-image";
  * Refresh or extend the set with: `npm run fetch-images -- --query "..." --count N`
  */
 const meta = {
-    title: "Styles/Imagery",
+    title: "Foundations/Imagery",
     parameters: { layout: "fullscreen" },
     tags: ["autodocs"],
 } satisfies Meta;

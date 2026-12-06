@@ -245,9 +245,9 @@ const BlogHeaderSidebar02 = () => {
                                 )}
                             >
                                 {article.isFeatured ? (
-                                    <div className="flex flex-col gap-5 lg:flex-row lg:items-start xl:gap-8">
+                                    <div className="flex flex-col gap-5 lg:flex-row lg:items-center xl:gap-8">
                                         <a href={article.href} className="shrink-0 overflow-hidden rounded-2xl" tabIndex={-1}>
-                                            <img src={article.thumbnailUrl} alt={article.title} className="aspect-[1.5] w-full object-cover transition duration-100 ease-linear hover:scale-105 lg:w-105 xl:w-140" />
+                                            <img src={article.thumbnailUrl} alt={article.title} className="h-55 w-full object-cover transition duration-100 ease-linear hover:scale-105 md:aspect-square md:h-auto lg:w-105" />
                                         </a>
 
                                         <div className="flex flex-col gap-6">

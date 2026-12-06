@@ -1,0 +1,174 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+import { DefList, Lead, Page, SectionIntro, SectionTitle } from "@/start-here/ui";
+import socialTumblr from "./art/social-tumblr.jpg";
+import thumbSdk from "./art/thumb-sdk-3.jpg";
+import thumbTumblr from "./art/thumb-tumblr.jpg";
+import { CropPreviews, SafeZone, SocialCard, SpecTable } from "./image-sizes-ui";
+
+<Meta title="Webflow Kit/Image Sizes" />
+
+<Page>
+
+<SectionTitle>Image sizes</SectionTitle>
+<SectionIntro>
+    What to export for a blog post, and how each image is cropped once it is live. The numbers were measured on
+    adsbynimbus.com/news on December 6, 2026, across the news page and all 19 articles.
+</SectionIntro>
+
+<Lead>
+    Every post needs <b>three images</b>: a thumbnail, a hero and a social share card. The thumbnail is the one that
+    gets cropped, and it is cropped differently in each place it appears. <b>Keep what matters in the middle</b> and
+    one file works everywhere.
+</Lead>
+
+<SectionTitle>What to export</SectionTitle>
+<SectionIntro>One row per image. Sizes are in pixels and are the file you upload to Webflow.</SectionIntro>
+
+<SpecTable
+    rows={[
+        {
+            asset: "Thumbnail",
+            size: "1400 × 792",
+            ratio: "1.77 : 1",
+            format: "PNG or WebP, under 250 KB",
+            shows: "Cards on the news page, the featured card, and the “more posts” cards under an article. Cropped to fit each one.",
+        },
+        {
+            asset: "Hero",
+            size: "1400 × 792",
+            ratio: "1.77 : 1",
+            format: "PNG or WebP, under 250 KB",
+            shows: "The top of the article, 720 px wide. Shown whole, never cropped.",
+        },
+        {
+            asset: "Social share",
+            size: "1200 × 630",
+            ratio: "1.91 : 1",
+            format: "PNG or JPG, under 300 KB",
+            shows: "Link previews on LinkedIn, X and Slack. It does not appear on the page.",
+        },
+        {
+            asset: "Inline image",
+            size: "1440 wide",
+            ratio: "Any",
+            format: "PNG for screens and diagrams, JPG for photos",
+            shows: "Inside the article body, up to 720 px wide, with 12 px corners.",
+        },
+        {
+            asset: "Customer logo",
+            size: "SVG",
+            ratio: "Wide or square",
+            format: "SVG, trimmed to the artwork with no padding",
+            shows: "The Logo Statement embed. Wide logos fit a 160 × 48 box, square logos a 190 × 96 box.",
+        },
+        {
+            asset: "Headshot",
+            size: "192 × 192",
+            ratio: "1 : 1",
+            format: "JPG or PNG, under 30 KB",
+            shows: "The Pull Quote avatar, a 48 px circle.",
+        },
+    ]}
+/>
+
+<SectionTitle>The thumbnail safe zone</SectionTitle>
+<SectionIntro>
+    The same thumbnail fills a square on the featured card and a wide strip on the cards under an article. Anything
+    outside the middle 792 × 520 px is cut somewhere.
+</SectionIntro>
+
+<SafeZone src={thumbSdk} alt="The Nimbus SDK 3.0 thumbnail with the safe zone outlined" />
+
+<SectionTitle>How one thumbnail is cropped</SectionTitle>
+<SectionIntro>The Tumblr case study thumbnail in each place it appears, at the proportions the site uses. Crops are centered.</SectionIntro>
+
+<CropPreviews
+    src={thumbTumblr}
+    alt="The Tumblr case study thumbnail: a hand holding a phone"
+    crops={[
+        { name: "Featured card", size: "421 × 421", width: 1, height: 1, note: "A square. Loses 22% from each side. This is the tightest crop across." },
+        { name: "News page card", size: "393 × 200", width: 393, height: 200, note: "Loses 5% from the top and bottom." },
+        { name: "Card under an article", size: "538 × 200", width: 538, height: 200, note: "Loses 17% from the top and bottom. This is the tightest crop down." },
+        { name: "Card on a phone", size: "342 × 200", width: 342, height: 200, note: "Close to the whole image. Loses 2% from each side." },
+    ]}
+/>
+
+<SectionTitle>Where each image shows</SectionTitle>
+<SectionIntro>Sizes on screen at four widths: desktop (1440), small laptop (992), tablet (768) and phone (390).</SectionIntro>
+
+<DefList
+    items={[
+        {
+            term: "News page card",
+            detail: (
+                <>
+                    Always <b>200 px tall</b>; only the width changes. 393 × 200 on desktop, 315 × 200 on a small laptop, 430 × 200 on a tablet, 342 × 200
+                    on a phone. 16 px corners.
+                </>
+            ),
+        },
+        {
+            term: "Featured card",
+            detail: (
+                <>
+                    The newest post. A <b>square</b>: 421 × 421 on desktop, 340 × 340 on a small laptop, 430 × 430 on a tablet. On a phone it becomes
+                    342 × 220.
+                </>
+            ),
+        },
+        {
+            term: "Article hero",
+            detail: (
+                <>
+                    720 × 407 on desktop, 342 × 194 on a phone, with 16 px corners. The whole image shows. On a case study, metric cards sit over the{" "}
+                    <b>top right</b> and <b>bottom left</b>, and a “Case study” tab sits over the top left.
+                </>
+            ),
+        },
+        { term: "Card under an article", detail: "538 × 200 on desktop, 342 × 200 on a phone." },
+        { term: "Inline image", detail: "As wide as the text column: up to 720 px on desktop, 342 px on a phone. Smaller images sit centered at their own size." },
+        { term: "Customer logo", detail: "160 × 48 (150 × 44 on a phone). Square logos get 190 × 96 (150 × 76 on a phone). The logo is scaled to fit and aligned left." },
+        { term: "Headshot", detail: "A 48 px circle with a white gap and a colored ring." },
+    ]}
+/>
+
+<SectionTitle>Rules</SectionTitle>
+
+<DefList
+    items={[
+        { term: "One size for thumbnail and hero", detail: <>Both are <b>1400 × 792</b>. That is twice the hero’s size on screen, so it stays sharp on high-resolution displays. Larger files add weight and nothing else.</> },
+        { term: "Subject in the middle", detail: "The product, phone, logo or number goes inside the safe zone. Backgrounds can run to the edges." },
+        { term: "Text in a thumbnail", detail: "Short and inside the safe zone, like “3.0”. Leave the title out: the card already shows it." },
+        { term: "Case study heroes", detail: "Keep the top right and bottom left quiet. The metric cards cover them." },
+        { term: "A social share for every post", detail: <>Its own design at 1200 × 630: the customer logo, the Nimbus logo and one number. Without it, link previews fall back to another image at the wrong shape.</> },
+        { term: "Keep files light", detail: <>Under 250 KB for a thumbnail or hero. Cards on desktop load the full-size file, so 19 heavy thumbnails add up fast. Compress before uploading, or convert to WebP in Webflow’s Assets panel.</> },
+        { term: "Logos as SVG", detail: "Trim the file to the artwork. The box scales the logo to fit, so padding inside the file makes it look small." },
+        { term: "Headshots", detail: "Square, face centered, 192 × 192. The circle crops the corners." },
+        { term: "Alt text", detail: "Describe what the image shows. Card thumbnails use the post title automatically." },
+        { term: "File names", detail: <><code>post_thumb.png</code>, <code>post_hero.png</code>, <code>post_socialShare_1200x630.png</code>. One pattern, so a file’s job is clear in the Assets panel.</> },
+    ]}
+/>
+
+<SocialCard
+    src={socialTumblr}
+    alt="The Tumblr case study social share image: a phone, a 42% increase in revenue badge, and the Tumblr and Nimbus logos"
+    caption="A social share image at 1200 × 630: the customer logo, the Nimbus logo and one number."
+/>
+
+<SectionTitle>What is live today</SectionTitle>
+<SectionIntro>Where the 19 published posts already follow the rules, and where they do not.</SectionIntro>
+
+<DefList
+    items={[
+        { term: "Thumbnail size", detail: <><b>14 of 19</b> are 1400 × 792. Four older posts (Amazon, Meta, Google AdMob, Nimbus+) use 2400 × 1288, a slightly wider shape. The AWS post uses 2134 × 1196.</> },
+        { term: "Hero size", detail: "Follows the thumbnail: 1400 × 792 on most posts, 2400 × 1288 on the same four." },
+        { term: "Social share", detail: <><b>18 of 19</b> posts have one, all at 1200 × 630. The AWS post does not, so it shares its thumbnail. The site’s default share image is 600 × 341, half the recommended size.</> },
+        { term: "File weight", detail: <>Thumbnails add up to about <b>15 MB</b>. Thirteen are over 500 KB and the largest is 2.6 MB. The lightest, at 220 KB, shows the target is reachable.</> },
+        { term: "Headshots", detail: "Two are 128 × 128, which is fine. One is 1019 × 1021 and 1.5 MB for a 48 px circle." },
+        { term: "Logos", detail: "Two are SVG. One (WeatherBug) is a 150 × 32 WebP, which looks soft on high-resolution screens." },
+        { term: "Alt text", detail: "Every hero and inline image has it." },
+        { term: "File names", detail: <>Mixed: <code>_thumb</code>, <code>_thumbnail</code> and <code>Thumbnail.png</code> are all in use.</> },
+    ]}
+/>
+
+</Page>

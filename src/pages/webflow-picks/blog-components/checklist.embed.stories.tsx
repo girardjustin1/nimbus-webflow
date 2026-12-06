@@ -18,7 +18,7 @@ interface Args {
 }
 
 const meta: Meta<Args> = {
-    title: "Rich Text Editor/Embed Kit/Lists & Steps/Checklist",
+    title: "Webflow Kit/Embed Kit/Lists & Steps/Checklist",
     parameters: { layout: "fullscreen" },
     decorators: [
         (Story) => (

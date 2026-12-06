@@ -33,7 +33,7 @@ interface Args {
 const valuesHelp = "Comma-separated numbers, one per axis";
 
 const meta: Meta<Args> = {
-    title: "Rich Text Editor/Embed Kit/Metrics & Charts/Stack Comparison",
+    title: "Webflow Kit/Embed Kit/Metrics & Charts/Stack Comparison",
     parameters: { layout: "fullscreen" },
     decorators: [
         (Story) => (
@@ -64,7 +64,7 @@ const meta: Meta<Args> = {
 export default meta;
 type Story = StoryObj<Args>;
 
-/** A radar comparing up to 3 stacks, each its own color (picker). Requires the Chart.js runtime (Embed Kit → *Charts runtime*). */
+/** A radar comparing up to 3 stacks, each its own color (picker). Requires the Chart.js runtime (Embed Kit → Charts runtime). */
 export const Embed: Story = {
     args: {
         title: "Nimbus vs. a legacy stack",

@@ -41,7 +41,7 @@ interface Args {
 const valuesHelp = "Comma-separated numbers, one per X label";
 
 const meta: Meta<Args> = {
-    title: "Rich Text Editor/Embed Kit/Metrics & Charts/Line Chart",
+    title: "Webflow Kit/Embed Kit/Metrics & Charts/Line Chart",
     parameters: { layout: "fullscreen" },
     decorators: [
         (Story) => (
@@ -79,7 +79,7 @@ const meta: Meta<Args> = {
 export default meta;
 type Story = StoryObj<Args>;
 
-/** Up to 4 lines; set the Y-axis min/max/step to fix the scale (blank = auto). Requires the Chart.js runtime (Embed Kit → *Charts runtime*). */
+/** Up to 4 lines; set the Y-axis min/max/step to fix the scale (blank = auto). Requires the Chart.js runtime (Embed Kit → Charts runtime). */
 export const Embed: Story = {
     args: {
         title: "eCPM trend, last 6 months",

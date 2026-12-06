@@ -484,7 +484,7 @@ const escConfig = (json: string): string => json.replace(/&/g, "&amp;").replace(
 
 /**
  * Build a chart embed. The chart renders via the Nimbus charts runtime
- * (Embed Kit → *Charts runtime*), which reads `data-chart` + `data-config`.
+ * (Embed Kit → Charts runtime), which reads `data-chart` + `data-config`.
  */
 export function buildChartEmbed(type: ChartType, title: string, config: unknown, description?: string): string {
     const json = escConfig(JSON.stringify(config));

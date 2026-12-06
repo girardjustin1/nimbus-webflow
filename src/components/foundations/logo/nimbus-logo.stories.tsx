@@ -2,11 +2,10 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 import { NimbusLogo } from "@/components/foundations/logo/nimbus-logo";
 
 /**
- * Foundations → Logos
  * The Nimbus wordmark assets in both variants.
  */
 const meta = {
-    title: "Styles/Logos",
+    title: "Foundations/Logos",
     component: NimbusLogo,
     parameters: { layout: "fullscreen" },
     tags: ["autodocs"],

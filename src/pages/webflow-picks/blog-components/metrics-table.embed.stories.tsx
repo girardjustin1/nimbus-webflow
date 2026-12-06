@@ -45,7 +45,7 @@ interface Args {
 const rowHelp = "Cell values, comma-separated (one per column). First cell is the row label.";
 
 const meta: Meta<Args> = {
-    title: "Rich Text Editor/Embed Kit/Metrics & Charts/Metrics Table",
+    title: "Webflow Kit/Embed Kit/Metrics & Charts/Metrics Table",
     parameters: { layout: "fullscreen" },
     decorators: [
         (Story) => (

@@ -2,7 +2,7 @@
  * Nimbus Blog — chart runtime (Chart.js)
  *
  * Paste the Chart.js CDN tag + this runtime into Webflow's site-wide custom code
- * ONCE (see Embed Kit → *Charts runtime*). Then every chart embed is just a
+ * ONCE (see Embed Kit → Charts runtime). Then every chart embed is just a
  * `<div class="blog-chart" data-chart="line|bar|doughnut|radar" data-config='…'>`
  * that the runtime finds and renders — no per-embed script needed.
  */

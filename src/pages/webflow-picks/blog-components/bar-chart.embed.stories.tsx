@@ -40,7 +40,7 @@ interface Args {
 }
 
 const meta: Meta<Args> = {
-    title: "Rich Text Editor/Embed Kit/Metrics & Charts/Bar Chart",
+    title: "Webflow Kit/Embed Kit/Metrics & Charts/Bar Chart",
     parameters: { layout: "fullscreen" },
     decorators: [
         (Story) => (
@@ -89,7 +89,7 @@ const meta: Meta<Args> = {
 export default meta;
 type Story = StoryObj<Args>;
 
-/** Each bar's color is a picker; set the Y-axis min/max/step to fix the scale (blank = auto). Requires the Chart.js runtime (Embed Kit → *Charts runtime*). */
+/** Each bar's color is a picker; set the Y-axis min/max/step to fix the scale (blank = auto). Requires the Chart.js runtime (Embed Kit → Charts runtime). */
 export const Embed: Story = {
     args: {
         title: "Floored eCPM by geo",

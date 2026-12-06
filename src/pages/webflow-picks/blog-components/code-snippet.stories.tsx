@@ -4,7 +4,7 @@ import { tokenizeCode } from "@/webflow-embeds/builders";
 import { NIMBUS_CODE_TEXT } from "./code-snippet.sample";
 
 const meta = {
-    title: "Webflow Guide/Blog Components/Callouts & Quotes/Code Snippet",
+    title: "Components/Article Components/Callouts & Quotes/Code Snippet",
     component: CodeSnippet,
     parameters: { layout: "fullscreen" },
     decorators: [

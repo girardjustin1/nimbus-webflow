@@ -10,7 +10,7 @@ import WebflowPicksNews from "./news";
  * inside the article body (pull quotes, testimonials) are kept.
  */
 const meta = {
-    title: "Webflow Guide/News",
+    title: "Blog Pages/News",
     component: WebflowPicksNews,
     parameters: { layout: "fullscreen" },
 } satisfies Meta<typeof WebflowPicksNews>;
