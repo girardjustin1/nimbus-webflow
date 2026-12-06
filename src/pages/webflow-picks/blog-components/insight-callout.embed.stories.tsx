@@ -9,7 +9,7 @@ interface Args {
 }
 
 const meta: Meta<Args> = {
-    title: "Rich Text Editor/Embed Kit/Callouts & Quotes/Insight Callout",
+    title: "Webflow Kit/Embed Kit/Callouts & Quotes/Insight Callout",
     parameters: { layout: "fullscreen" },
     decorators: [
         (Story) => (

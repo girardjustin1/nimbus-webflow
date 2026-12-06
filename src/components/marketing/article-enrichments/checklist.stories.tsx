@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Checklist } from "./checklist";
 
 const meta = {
-    title: "Templates Components/Body/Checklist",
+    title: "Components/Template Parts/Body/Checklist",
     component: Checklist,
     parameters: { layout: "padded" },
     tags: ["autodocs"],

@@ -38,7 +38,7 @@ interface Args {
 const itemsHelp = { name: "", description: "Separate bullet items with a semicolon ( ; )" };
 
 const meta: Meta<Args> = {
-    title: "Rich Text Editor/Embed Kit/Lists & Steps/Numbered Steps",
+    title: "Webflow Kit/Embed Kit/Lists & Steps/Numbered Steps",
     parameters: { layout: "fullscreen" },
     decorators: [
         (Story) => (

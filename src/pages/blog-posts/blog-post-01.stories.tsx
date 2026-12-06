@@ -148,7 +148,7 @@ const enriched01: NimbusArticle = {
  * to see how the template adapts to actual content.
  */
 const meta = {
-    title: "Blog Article Templates/01",
+    title: "Blog Pages/Article Templates/01",
     component: BlogPost01,
     parameters: { layout: "fullscreen" },
 } satisfies Meta<typeof BlogPost01>;

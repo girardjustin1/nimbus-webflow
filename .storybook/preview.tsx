@@ -8,26 +8,41 @@ import "../src/styles/globals.css";
 // as they will on the Webflow site (which loads this same CSS once).
 import "../src/webflow-embeds/blog-embeds.css";
 
+import { nimbusDocsTheme } from "./nimbus-chrome";
+
 const preview: Preview = {
     parameters: {
+        // Docs pages read in Proxima Nova on the app body colours (see nimbus-chrome.ts).
+        docs: { theme: nimbusDocsTheme },
         options: {
             storySort: {
                 method: "alphabetical",
+                // Five sections, top to bottom, for someone meeting this for the first time:
+                //   Start Here    the case study: what this is, what was built, where to go next
+                //   Blog Pages    the work shown whole: the pages live on Webflow, then the template explorations
+                //   Webflow Kit   how it ships: the Rich Text style guide and the copy-paste Embed Kit
+                //   Foundations   colour, type, icons, shape, elevation, logos, imagery
+                //   Components    the finer details: article components, then the parts the templates are built from
+                // Old addresses (before the 6 Dec 2026 regroup) redirect to the new ones (manager-head.html).
                 order: [
-                    "Overview",
-                    "Rich Text Editor",
-                    ["Content Style Guide", "Embed Kit", ["*Stylesheet*", "*Charts runtime*", "*"]],
-                    "Webflow Guide",
-                    ["Blog Directory", "Case Studies", "News", "Blog Components"],
+                    "Start Here",
+                    ["Overview", "How to read this", "What’s inside", "*"],
+                    "Blog Pages",
+                    [
+                        "Blog Directory",
+                        "Case Studies",
+                        "News",
+                        "Article Templates",
+                        ["Blog Directory", "01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11"],
+                    ],
+                    "Webflow Kit",
+                    ["Content Style Guide", "Embed Kit", ["Stylesheet", "Charts runtime", "*"]],
+                    "Foundations",
+                    ["Color", "Typography", "Icons", "Shape", "Elevation", "Logos", "Imagery"],
+                    "Components",
+                    ["Article Components", "Template Parts", ["Navigation", "Breadcrumbs", "Body", "Footer"]],
                     "White Background",
                     ["Blog Directory", "Case Studies", "News", "Blog Components"],
-                    "Styles",
-                    ["Color", "Elevation", "Icons", "Imagery", "Logos", "Shape", "Typography"],
-                    "Blog Article Templates",
-                    ["Blog Directory", "01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11"],
-                    "Templates Components",
-                    ["Navigation", "Breadcrumbs", "Body", "Footer"],
-                    "Blog Sections",
                     "*",
                 ],
             },

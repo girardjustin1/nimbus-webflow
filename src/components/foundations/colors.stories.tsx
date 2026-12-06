@@ -7,7 +7,7 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
  * tokens in `src/styles/theme.css` (brand = Nimbus teal).
  */
 const meta = {
-    title: "Styles/Color",
+    title: "Foundations/Color",
     parameters: { layout: "fullscreen" },
     tags: ["autodocs"],
 } satisfies Meta;

@@ -16,7 +16,7 @@ const TUMBLR_HERO_STATS: HeroStat[] = [
  * (pull quotes, testimonials) are kept.
  */
 const meta = {
-    title: "Webflow Guide/Case Studies",
+    title: "Blog Pages/Case Studies",
     component: WebflowPicksCaseStudies,
     parameters: { layout: "fullscreen" },
 } satisfies Meta<typeof WebflowPicksCaseStudies>;

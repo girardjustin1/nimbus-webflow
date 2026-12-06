@@ -6,7 +6,7 @@ import { BadgeGroup } from "@/components/base/badges/badge-groups";
  * Badge + label combos (e.g. announcement pills). brand = Nimbus teal.
  */
 const meta = {
-    title: "Templates Components/Body/Badge Groups",
+    title: "Components/Template Parts/Body/Badge Groups",
     component: BadgeGroup,
     parameters: { layout: "centered" },
     tags: ["autodocs"],

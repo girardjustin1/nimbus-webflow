@@ -1,0 +1,120 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+import heroArt from "./art/hero-blog.jpg";
+import deviceSet from "./art/mockup-blog-device-set.jpg";
+import caseStudyMac from "./art/mockup-case-study-macbook.jpg";
+import { Cta, CtaRow, ExploreCards, Figure, Hero, Lead, Page, SectionIntro, SectionTitle, SisterSystem, StepStrip, story } from "./ui";
+
+<Meta title="Start Here/Overview" />
+
+<Page>
+
+<Hero
+    eyebrow="Nimbus Blog Design"
+    title="One design system for the Nimbus blog, built to ship in Webflow."
+    lead="The blog directory, case studies and news for adsbynimbus.com, designed as one system and then turned into pieces an author can paste straight into Webflow."
+    chips={["3 Webflow-ready pages", "11 article layouts", "19 paste-in embeds", "100+ photos"]}
+    art={heroArt}
+    actions={
+        <CtaRow>
+            <Cta kind="primary" href={story("blog-pages-case-studies--tumblr-case-study")}>See a finished page</Cta>
+            <Cta kind="secondary" href={story("start-here-how-to-read-this--docs")}>How to read this</Cta>
+        </CtaRow>
+    }
+    caption="A case study first, then the details. Sample content is real Nimbus article copy."
+/>
+
+<Lead>
+    The Nimbus blog lives in Webflow, where an article body is <b>one Rich Text field</b>. Plain articles are easy
+    there. A metric, a chart or a pull quote is not. This system gives the blog one look, and gives authors those
+    richer blocks <b>without touching the marketing site’s own styles</b>.
+</Lead>
+
+<Figure
+    src={deviceSet}
+    alt="The Nimbus blog directory on a laptop, with the Tumblr case study and the directory on two phones"
+    caption="The blog directory on desktop, with the Tumblr case study and the directory on mobile. All three are live pages in this Storybook."
+/>
+
+<SectionTitle>How it came together</SectionTitle>
+<SectionIntro>Three steps, and each one is a section you can open.</SectionIntro>
+
+<StepStrip
+    steps={[
+        {
+            label: "Explore",
+            title: "Eleven layouts, one set of content",
+            body: "Eleven article layouts and ten directory layouts, each showing the same four real Nimbus articles, so designs can be compared like for like.",
+            href: story("blog-pages-article-templates-blog-directory--page-04"),
+            linkText: "Open the layouts",
+        },
+        {
+            label: "Choose",
+            title: "Three pages, tuned for Webflow",
+            body: "The directory, a case study and a news article were picked and adapted for a CMS blog: no bylines, month and year dates, four categories.",
+            href: story("blog-pages-blog-directory--default"),
+            linkText: "Open the pages",
+        },
+        {
+            label: "Ship",
+            title: "Components as paste-in embeds",
+            body: "Callouts, metrics, tables and charts rebuilt as HTML an author pastes into Webflow, with one stylesheet and one charts script installed once.",
+            href: story("webflow-kit-embed-kit-metrics-charts-bar-chart--embed"),
+            linkText: "Try an embed",
+        },
+    ]}
+/>
+
+<Figure
+    src={caseStudyMac}
+    tone="dark"
+    alt="The Tumblr case study page on a MacBook"
+    caption="The case study layout, with metric cards over the hero image. It began as article layout 02 and was adapted for Webflow."
+/>
+
+<SectionTitle>Explore next</SectionTitle>
+<SectionIntro>The sidebar follows the same order: the work shown whole, how it ships, then the parts it is made from.</SectionIntro>
+
+<ExploreCards
+    cards={[
+        {
+            eyebrow: "Blog Pages",
+            meta: "3 pages · 11 layouts",
+            title: "The work, shown whole",
+            body: "The three Webflow-ready pages first, then every layout that was explored on the way to them.",
+            href: story("blog-pages-case-studies--tumblr-case-study"),
+            linkText: "Start with the case study",
+        },
+        {
+            eyebrow: "Webflow Kit",
+            meta: "19 embeds",
+            title: "How an author uses it",
+            body: "The Rich Text style guide, and a playground for each embed: edit the copy, then copy the HTML into Webflow.",
+            href: story("webflow-kit-content-style-guide-rich-text-elements--rich-text-elements"),
+            linkText: "Open the style guide",
+        },
+        {
+            eyebrow: "Foundations",
+            meta: "7 topics",
+            title: "The rules underneath",
+            body: "Color, type, icons, shape, elevation, logos and the photo library that every page draws from.",
+            href: story("foundations-color--docs"),
+            linkText: "Open color",
+        },
+        {
+            eyebrow: "Components",
+            meta: "44 components",
+            title: "The finer details",
+            body: "Every article component with its variants, and the parts the page layouts are built from.",
+            href: story("components-article-components-callouts-quotes-stat-callout--teal"),
+            linkText: "Open a component",
+        },
+    ]}
+/>
+
+<SisterSystem
+    name="Nimbus Design System"
+    body="The same approach applied to the Nimbus publisher dashboard: every screen of the product rebuilt on one style guide. Same navigation, same structure, a different application."
+    href="https://girardjustin1.github.io/nimbus-v1/"
+/>
+
+</Page>

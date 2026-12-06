@@ -1,0 +1,102 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+import { DefList, ExploreCards, Page, SectionIntro, SectionTitle, story } from "./ui";
+
+<Meta title="Start Here/How to read this" />
+
+<Page>
+
+<SectionTitle>How to read this</SectionTitle>
+<SectionIntro>
+    This is a Storybook: a browsable library where every page and component is live, not a screenshot. Pick the
+    path that fits the time you have.
+</SectionIntro>
+
+<ExploreCards
+    columns={3}
+    cards={[
+        {
+            eyebrow: "5 minutes",
+            title: "The result",
+            body: "Read the overview, then open the three Webflow-ready pages. Resize the window to see them respond.",
+            href: story("blog-pages-blog-directory--default"),
+            linkText: "Open the directory",
+        },
+        {
+            eyebrow: "15 minutes",
+            title: "How it ships",
+            body: "Open an embed in the Webflow Kit, change its copy in the Controls panel and watch the HTML update.",
+            href: story("webflow-kit-embed-kit-callouts-quotes-pull-quote--embed"),
+            linkText: "Try the pull quote",
+        },
+        {
+            eyebrow: "A closer look",
+            title: "The system",
+            body: "Compare the eleven article layouts, then read the foundations and the component variants.",
+            href: story("blog-pages-article-templates-02--enriched"),
+            linkText: "Open layout 02",
+        },
+    ]}
+/>
+
+<SectionTitle>Where things are</SectionTitle>
+<SectionIntro>Five sections in the sidebar, in this order. The first three are open. The last two are reference and start closed.</SectionIntro>
+
+<DefList
+    items={[
+        {
+            term: "Start Here",
+            href: story("start-here-overview--docs"),
+            detail: "The case study, this guide, and a full inventory of what the system contains.",
+        },
+        {
+            term: "Blog Pages",
+            href: story("blog-pages-blog-directory--default"),
+            detail: (
+                <>
+                    The <b>Blog Directory</b>, <b>Case Studies</b> and <b>News</b> pages as they are built for Webflow, then{" "}
+                    <b>Article Templates</b>: the directory layouts and article layouts 01 to 11 that were explored.
+                </>
+            ),
+        },
+        {
+            term: "Webflow Kit",
+            href: story("webflow-kit-content-style-guide-rich-text-elements--rich-text-elements"),
+            detail: (
+                <>
+                    The <b>Content Style Guide</b> for Webflow’s Rich Text field, and the <b>Embed Kit</b>: the stylesheet, the
+                    charts runtime and 19 embeds grouped by kind.
+                </>
+            ),
+        },
+        {
+            term: "Foundations",
+            href: story("foundations-color--docs"),
+            detail: "Color, Typography, Icons, Shape, Elevation, Logos and Imagery.",
+        },
+        {
+            term: "Components",
+            href: story("components-template-parts-navigation--docs"),
+            detail: (
+                <>
+                    <b>Article Components</b>: the React version of each article block, with its color and layout variants.{" "}
+                    <b>Template Parts</b>: navigation, breadcrumbs, footer and the body pieces the layouts are assembled from.
+                </>
+            ),
+        },
+    ]}
+/>
+
+<SectionTitle>Finding your way around a page</SectionTitle>
+
+<DefList
+    items={[
+        { term: "Docs", detail: "A written page: what a component is for, with every variant shown together." },
+        { term: "A story", detail: "One state of a page or component, shown alone at full size. The items under each sidebar entry are its stories." },
+        { term: "Controls", detail: "The panel under a story. Change the text, colors or options and the preview updates as you type." },
+        { term: "Embed stories", detail: "In the Embed Kit, the preview is followed by the HTML to copy. Edit in Controls first, then copy." },
+        { term: "Full screen", detail: "The arrows at the top right hide the sidebar, which helps on the full blog pages." },
+        { term: "Search", detail: "Press ⌘K (Ctrl K on Windows) and type a name, such as “pull quote”." },
+    ]}
+/>
+
+</Page>

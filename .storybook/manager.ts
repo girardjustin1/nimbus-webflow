@@ -1,22 +1,24 @@
 import { addons } from "storybook/manager-api";
-import { create } from "storybook/theming/create";
+import { nimbusManagerTheme } from "./nimbus-chrome";
 
-// Brand the Storybook manager (sidebar header + browser tab) as "Nimbus Blog Design".
-const theme = create({
-    base: "light",
-    brandTitle: "Nimbus Blog Design",
-    brandUrl: "https://www.adsbynimbus.com",
-    brandTarget: "_blank",
+// The Nimbus wordmark replaces the Storybook logo; the small label beside it
+// (set in manager-head.html) says which Nimbus Storybook this is.
+const PRODUCT_TITLE = "Nimbus Blog Design";
+
+addons.setConfig({
+    theme: nimbusManagerTheme(PRODUCT_TITLE),
+    sidebar: {
+        // First-time visitors see the story of the work first; the reference
+        // sections start closed and open on demand.
+        collapsedRoots: ["foundations", "components"],
+    },
 });
 
-addons.setConfig({ theme });
-
-// Keep the browser tab titled "Nimbus Blog Design" as you navigate between stories.
-const BASE_TITLE = "Nimbus Blog Design";
+// Storybook titles the tab "<page> ⋅ Storybook"; put the product name where "Storybook" is.
 const applyTitle = () => {
-    if (!document.title.includes(BASE_TITLE)) {
-        document.title = document.title === "" ? BASE_TITLE : `${document.title} ⋅ ${BASE_TITLE}`;
-    }
+    if (document.title.includes(PRODUCT_TITLE)) return;
+    const page = document.title.replace(/\s*⋅?\s*Storybook\s*$/, "");
+    document.title = page ? `${page} ⋅ ${PRODUCT_TITLE}` : PRODUCT_TITLE;
 };
 applyTitle();
 new MutationObserver(applyTitle).observe(document.querySelector("title")!, { childList: true });

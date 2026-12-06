@@ -3,11 +3,11 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 /**
  * Content Style Guide — every native element you can pick from Webflow's Rich
  * Text editor, styled by the blog's `.blog-prose` class (part of the Embed Kit
- * *Stylesheet*). Apply `blog-prose` to a Rich Text element on the Webflow site
+ * Stylesheet). Apply `blog-prose` to a Rich Text element on the Webflow site
  * and the CMS body renders exactly like this.
  */
 const meta = {
-    title: "Rich Text Editor/Content Style Guide/Rich Text Elements",
+    title: "Webflow Kit/Content Style Guide/Rich Text Elements",
     parameters: { layout: "fullscreen" },
     decorators: [
         (Story) => (

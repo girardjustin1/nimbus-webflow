@@ -7,7 +7,7 @@ import { EmbedStylesheet } from "@/webflow-embeds/embed-playground";
  * Rich Text block is styled from here.
  */
 const meta = {
-    title: "Rich Text Editor/Embed Kit/*Stylesheet*",
+    title: "Webflow Kit/Embed Kit/Stylesheet",
     parameters: { layout: "fullscreen" },
     decorators: [
         (Story) => (

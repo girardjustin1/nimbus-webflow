@@ -1,11 +1,11 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 
 /**
- * Styles → Elevation
+ * Foundations → Elevation
  * The shadow scale from the theme (--shadow-*), used for cards, popovers, modals.
  */
 const meta = {
-    title: "Styles/Elevation",
+    title: "Foundations/Elevation",
     parameters: { layout: "fullscreen" },
     tags: ["autodocs"],
 } satisfies Meta;

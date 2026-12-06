@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 import { StatCallout } from "@/components/marketing/article-enrichments/article-enrichments";
 
 const meta = {
-    title: "Webflow Guide/Blog Components/Callouts & Quotes/Stat Callout",
+    title: "Components/Article Components/Callouts & Quotes/Stat Callout",
     component: StatCallout,
     parameters: { layout: "fullscreen" },
     decorators: [

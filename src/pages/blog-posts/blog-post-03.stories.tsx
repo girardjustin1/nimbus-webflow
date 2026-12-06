@@ -138,7 +138,7 @@ const enriched02: NimbusArticle = {
 };
 
 const meta = {
-    title: "Blog Article Templates/03",
+    title: "Blog Pages/Article Templates/03",
     component: BlogPost03,
     parameters: { layout: "fullscreen" },
 } satisfies Meta<typeof BlogPost03>;

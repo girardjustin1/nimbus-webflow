@@ -16,6 +16,10 @@ const config: StorybookConfig = {
     "@storybook/addon-a11y",
     "@storybook/addon-docs"
   ],
-  "framework": "@storybook/react-vite"
+  "framework": "@storybook/react-vite",
+  // A design showcase, not an onboarding flow: no "what's new" toast and no
+  // "become an expert" checklist in the sidebar.
+  "core": { "disableWhatsNewNotifications": true },
+  "features": { "sidebarOnboardingChecklist": false }
 };
 export default config;

@@ -1,0 +1,187 @@
+import { Meta } from "@storybook/addon-docs/blocks";
+import { DefList, Page, SectionIntro, SectionTitle, story } from "./ui";
+
+<Meta title="Start Here/What’s inside" />
+
+<Page>
+
+<SectionTitle>What’s inside</SectionTitle>
+<SectionIntro>The full inventory, section by section, for when you want the specifics. Names in bold match the sidebar.</SectionIntro>
+
+<DefList
+    items={[
+        { term: "Framework", detail: "React 19 and TypeScript" },
+        { term: "Styling", detail: "Tailwind CSS v4 with semantic design tokens" },
+        { term: "Behavior and accessibility", detail: <>React Aria Components, imported with an <code>Aria</code> prefix</> },
+        { term: "Charts", detail: "Recharts inside Storybook, Chart.js in the Webflow embeds" },
+        { term: "Brand", detail: <>Teal <code>#08c6c7</code>, pink <code>#DA6EA3</code>, navy <code>#003a5b</code>, cream <code>#F9F7F3</code>, set in Proxima Nova</> },
+        { term: "Imagery", detail: "106 locally hosted Unsplash photos in 19 ad-tech collections, each with photographer credit" },
+    ]}
+/>
+
+<SectionTitle>Blog Pages</SectionTitle>
+<SectionIntro>The work shown whole: the pages built for Webflow, then the layouts explored on the way.</SectionIntro>
+
+<DefList
+    items={[
+        {
+            term: "Blog Directory",
+            href: story("blog-pages-blog-directory--default"),
+            detail: "The blog index: heading, search, category filter, a featured post and a grid of cards.",
+        },
+        {
+            term: "Case Studies",
+            href: story("blog-pages-case-studies--tumblr-case-study"),
+            detail: "The case study layout, including the Tumblr case study with metric cards, charts and pull quotes.",
+        },
+        {
+            term: "News",
+            href: story("blog-pages-news--floors"),
+            detail: "The news article layout, shown with four real articles.",
+        },
+        {
+            term: "What “tuned for Webflow” means",
+            detail: "No author bylines, dates as month and year, and one taxonomy: Case Study, News, Announcement, Product.",
+        },
+        {
+            term: "Article Templates",
+            href: story("blog-pages-article-templates-blog-directory--page-04"),
+            detail: (
+                <>
+                    Ten directory layouts and <b>eleven article layouts (01 to 11)</b>. Every article layout has five stories: The
+                    Nimbus Dynamic Unit, Ad Quality, Floors: Pricing Power, Prebid Is Now Live, and an <b>Enriched</b> version woven
+                    through with article components. Each article carries its own hero image.
+                </>
+            ),
+        },
+    ]}
+/>
+
+<SectionTitle>Webflow Kit</SectionTitle>
+<SectionIntro>
+    Everything an author needs to build an article body in Webflow. All of it is namespaced under <code>.blog-*</code>, so it
+    never affects the marketing site.
+</SectionIntro>
+
+<DefList
+    items={[
+        {
+            term: "Content Style Guide",
+            href: story("webflow-kit-content-style-guide-rich-text-elements--rich-text-elements"),
+            detail: (
+                <>
+                    Every native Rich Text element (headings, lists, quotes, links, code) styled by the <code>blog-prose</code> class,
+                    including a light code block with line numbers and Nimbus syntax colors.
+                </>
+            ),
+        },
+        {
+            term: "Stylesheet",
+            href: story("webflow-kit-embed-kit-stylesheet--stylesheet"),
+            detail: "The one stylesheet pasted into Webflow once. Every embed relies on it.",
+        },
+        {
+            term: "Charts runtime",
+            href: story("webflow-kit-embed-kit-charts-runtime--runtime"),
+            detail: (
+                <>
+                    Chart.js and a small script, pasted once, so chart embeds draw themselves from a <code>data-config</code> attribute
+                    with no script per embed.
+                </>
+            ),
+        },
+        { term: "Callouts & Quotes", detail: "Code Snippet, Insight Callout, Key Takeaway, Pull Quote, Stat Callout" },
+        { term: "Lists & Steps", detail: "Checklist, Checklist v2, FAQ, Numbered Steps" },
+        { term: "Media & Meta", detail: "Imagery Idea, Logo Statement, Tag List" },
+        {
+            term: "Metrics & Charts",
+            detail: "Bar Chart, Line Chart, Pie Chart, Stack Comparison, Metrics Row, Metrics Table, Performance Panels. Charts have a color picker per item, a description line and Y-axis controls.",
+        },
+    ]}
+/>
+
+<SectionTitle>Foundations</SectionTitle>
+<SectionIntro>The rules every component is built on. Change these and the whole system follows.</SectionIntro>
+
+<DefList
+    items={[
+        {
+            term: "Color",
+            href: story("foundations-color--docs"),
+            detail: (
+                <>
+                    Semantic text, background, border and foreground tokens such as <code>text-primary</code> and{" "}
+                    <code>bg-brand-solid</code>, in light and dark. Components use tokens, never raw palette values.
+                </>
+            ),
+        },
+        { term: "Typography", href: story("foundations-typography--docs"), detail: "The Proxima Nova type scale, display and text sizes." },
+        { term: "Icons", href: story("foundations-icons--docs"), detail: "The line icon set and sizing guidance." },
+        { term: "Shape", href: story("foundations-shape--docs"), detail: "The corner radius scale." },
+        { term: "Elevation", href: story("foundations-elevation--docs"), detail: "The shadow scale." },
+        { term: "Logos", href: story("foundations-logos--docs"), detail: "The Nimbus wordmark in blue and white, with sizes." },
+        { term: "Imagery", href: story("foundations-imagery--docs"), detail: "The whole photo library, grouped by collection." },
+    ]}
+/>
+
+<SectionTitle>Components</SectionTitle>
+<SectionIntro>The finer details: each component with its variants.</SectionIntro>
+
+<DefList
+    items={[
+        {
+            term: "Article Components",
+            href: story("components-article-components-callouts-quotes-stat-callout--teal"),
+            detail: "The React version of each article block, in the same four groups as the Embed Kit, with teal, pink and navy colorways and layout variants.",
+        },
+        {
+            term: "Template Parts: page frame",
+            href: story("components-template-parts-navigation--docs"),
+            detail: "Navigation, Breadcrumbs and the dark navy Footer.",
+        },
+        {
+            term: "Template Parts: small pieces",
+            detail: "Buttons (teal and Nimbus pink), Badges, Badge Groups, Avatars, Author Byline, Blog Cards, Category Tabs, Tag List, Pagination.",
+        },
+        {
+            term: "Template Parts: content sections",
+            detail: "Content (rich text and split image), Metrics, Testimonials, Newsletter, FAQ.",
+        },
+        {
+            term: "Template Parts: article enrichments",
+            detail: "Stat Callout, Metrics Row, Metrics Table, Demand Mix (Pie), Stack Comparison (Radar), Checklist, Key Takeaway, Pull Quote, Imagery Idea.",
+        },
+    ]}
+/>
+
+<SectionTitle>How the content works</SectionTitle>
+
+<DefList
+    items={[
+        {
+            term: "Articles are data",
+            detail: (
+                <>
+                    Each article is a list of typed blocks (<code>heading</code>, <code>paragraph</code>, <code>quote</code>,{" "}
+                    <code>stat</code>, <code>metricsTable</code>, <code>checklist</code> and more). One renderer maps each block to
+                    its component, so editing an article once updates every layout.
+                </>
+            ),
+        },
+        {
+            term: "Photos are local",
+            detail: (
+                <>
+                    <code>npm run fetch-images -- --query "…"</code> downloads Unsplash photos into the repository and rebuilds
+                    the Imagery gallery. Nothing is fetched at runtime.
+                </>
+            ),
+        },
+        {
+            term: "Conventions",
+            detail: "File names in kebab-case, semantic color tokens only, and the brand color scale kept in one file (src/styles/theme.css).",
+        },
+    ]}
+/>
+
+</Page>

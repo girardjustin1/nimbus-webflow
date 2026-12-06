@@ -8,7 +8,7 @@ import BlogPost02 from "./blog-post-02";
  * to see how the template adapts to actual content.
  */
 const meta = {
-    title: "Blog Article Templates/02",
+    title: "Blog Pages/Article Templates/02",
     component: BlogPost02,
     parameters: { layout: "fullscreen" },
 } satisfies Meta<typeof BlogPost02>;
