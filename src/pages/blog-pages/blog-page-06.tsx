@@ -279,7 +279,6 @@ const BlogHeaderFeaturedPost02 = () => {
                         alt={featuredArticle.title}
                         className="absolute inset-0 size-full object-cover"
                     />
-                    <div className="absolute top-0 left-0 size-20 bg-linear-to-br from-bg-primary from-50% via-black via-50% to-black"></div>
 
                     <div className="absolute inset-x-0 bottom-0 w-full bg-linear-to-t from-[#003a5b] via-[#003a5b]/80 to-transparent pt-32">
                         <div className="flex w-full items-start gap-6 p-8">

@@ -273,7 +273,6 @@ export const BlogHeaderFeaturedPost02 = () => {
                     className="relative hidden w-full overflow-hidden outline-focus-ring select-none focus:outline-2 focus:outline-offset-4 md:block md:h-145 lg:h-180"
                 >
                     <div className="absolute inset-0 size-full object-cover bg-[#84D7D9]" />
-                    <div className="absolute top-0 left-0 size-20 bg-linear-to-br from-bg-primary from-50% via-black via-50% to-black"></div>
 
                     <div className="absolute inset-x-0 bottom-0 w-full bg-linear-to-t from-[#003a5b] via-[#003a5b]/80 to-transparent pt-32">
                         <div className="flex w-full items-start gap-6 p-8">
