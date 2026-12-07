@@ -80,7 +80,11 @@ export const RichTextElements: StoryObj = {
             </Block>
 
             <Block tag="Blockquote">
-                <blockquote>“Migrating to Nimbus full-stack mediation unified our auction and lifted eCPM — without adding operational overhead.”</blockquote>
+                <blockquote>
+                    “Moving to full-stack mediation helped us better align our monetization infrastructure with the scale and complexity of Tumblr’s mobile
+                    experience — and the results have been significant.”
+                </blockquote>
+                <p>— Julia Wilson, Tumblr</p>
             </Block>
 
             <Block tag="Image · figure + figcaption">
